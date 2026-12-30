@@ -99,6 +99,16 @@ button:hover, .btn:hover { filter: brightness(1.08); }
   margin: 14px 0 6px;
 }
 
+.fig {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px 16px 10px;
+  margin: 16px 0 0;
+  box-shadow: 0 1px 3px #0002;
+}
+.fig svg { display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto; }
+.fig figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 8px; }
+
 .quiz {
   background: #fff;
   border-radius: 14px;

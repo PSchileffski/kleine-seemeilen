@@ -96,6 +96,10 @@
       "<h1>" + esc(n.title) + "</h1>" +
       '<div class="timer"><span id="clock">' + n.minutes + ':00</span> <button id="start">▶ 5-Min-Timer</button></div>' +
       '<div class="body">' + md(n.body) + "</div>" +
+      (window.FIGURES && window.FIGURES[n.id]
+        ? '<figure class="fig">' + window.FIGURES[n.id].svg +
+          "<figcaption>" + esc(window.FIGURES[n.id].caption) + "</figcaption></figure>"
+        : "") +
       '<section class="quiz"><h3>Kurz-Check</h3>' +
       "<p>" + esc(n.quiz.q) + "</p>" +
       '<form id="quiz">' +

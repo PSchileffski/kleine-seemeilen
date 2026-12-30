@@ -140,6 +140,10 @@ Die Strecke führt überwiegend nach Osten bis Nordosten. Bei **Westwind** segel
 ## Trimm-Signal
 Flattert das Vorliek des Vorsegels, ist die Schot zu offen. Dichter holen, bis es ruhig steht.
 
+## Vertiefung
+- Am Wind krängt das Boot am stärksten. Die Geschwindigkeit über Grund ist dort oft niedriger als bei halbem Wind.
+- Halber Wind ist meist der schnellste Kurs. Bei raumschots und vor dem Wind droht die ungewollte Halse, daher Großbaum sichern.
+
 > Merksatz: Die Richtung zum Wind bestimmt Geschwindigkeit, Krängung und Bequemlichkeit.
 `,
     quiz: {
@@ -253,6 +257,11 @@ Mond und Sonne ziehen das Meer an. Zweimal täglich steigt und fällt der Wasser
 - HW- und NW-Zeiten für jeden Hafen und jede Engstelle aus Gezeitentafeln. Apps sind eine Ergänzung, keine alleinige Quelle.
 - Die **verfügbare Wassertiefe ändert sich mit der Gezeit**. In Watt- und Hafeneinfahrten zählt jeder Dezimeter.
 
+## Vertiefung
+- Die Gezeit verschiebt sich täglich: Hochwasser kommt ungefähr 50 Minuten später als am Vortag.
+- Springtiden treten meist ein bis zwei Tage nach Neu- und Vollmond auf.
+- Luftdruck und Wind verändern den Wasserstand. Hoher Luftdruck senkt ihn, niedriger hebt ihn. Starker Wind kann Wasser in die Nordsee drücken oder aus ihr heraus (Windstau). Die Gezeitentafel ist deshalb eine Vorhersage.
+
 > Merksatz: Die Gezeit entscheidet, wie viel Wasser du hast und in welche Richtung der Strom läuft.
 `,
     quiz: {
@@ -281,6 +290,10 @@ Tidenhub 3,0 m. Zwei Stunden nach NW steht das Wasser ungefähr bei 1/12 + 2/12 
 
 ## Warum wichtig
 Du kannst grob abschätzen, wie hoch das Wasser in einer Einfahrt oder über einer Untiefe steht. Das ist eine Schätzung. Vor einer Untiefe immer Seekarte und Pegelangaben prüfen.
+
+## Vertiefung
+- Die Zwölftelregel ist eine Näherung für gleichmäßige Gezeiten. In Watt- und Flussmündungsgebieten weicht der Verlauf davon ab.
+- Für Entscheidungen an Engstellen zählt die Gezeitentafel für den konkreten Ort, nicht die Faustregel.
 
 > Merksatz: Nicht linear rechnen. Am Anfang und am Ende steigt oder fällt das Wasser langsamer.
 `,
@@ -370,6 +383,10 @@ Die tatsächliche Wassertiefe = Tiefe in der Karte + Pegel zum Zeitpunkt.
 2. Maßstab prüfen. Große Maßstäbe zeigen mehr Detail und sind für Einfahrten besser.
 3. Aktuelle Karten verwenden und Berichtigungen (Nachrichten für Seefahrer) beachten.
 
+## Vertiefung
+- Pegelangaben aus der Gezeitentafel sind Vorhersagen. Wind und Luftdruck können sie um Dezimeter verändern.
+- Sandbänke und Priele verlagern sich. Deshalb vor jedem Törn aktuelle Karten und Warnungen prüfen.
+
 > Merksatz: Eine alte Karte ist eine Gefahr. Nutze nur aktuelle, amtliche Seekarten.
 `,
     quiz: {
@@ -397,6 +414,11 @@ Gelb-schwarze Tonnen zeigen an, wo die Gefahr liegt. Das sichere Wasser liegt in
 
 ## Leuchtfeuer
 Jedes Leuchtfeuer hat eine **Kennung** (Farbe und Blinkrhythmus). Die Kennung steht in der Karte und in den Leuchtfeuer-Verzeichnissen. Verwechsle nie Leuchtfeuer untereinander.
+
+## Vertiefung
+- In Region B (z. B. USA, Japan) ist die Seitenregel umgekehrt: Rot bleibt rechts, wenn man einläuft. Auf dieser Strecke gilt Region A.
+- Tonnen können verlegt werden oder sich losreißen. Eine Tonne ist deshalb kein Ersatz für Kartenarbeit und Peilung.
+- Leuchtfeuer erkennt man an Farbe und Kennung (Blinkrhythmus). Die Kennung im Leuchtfeuer-Verzeichnis nachschlagen, bevor man sich darauf verlässt.
 
 > Merksatz: Von See rein: Rot an Backbord, Grün an Steuerbord.
 `,
@@ -609,6 +631,10 @@ Gemeinsam mit dem Skipper eine Checkliste durchgehen: Funktionstests, Verfallsda
 ## Üben
 Mit einem Fender oder Schwimmkörper im Hafen üben. Jede Person an Bord sollte wissen, wo Ring, Leine und MOB-Taste sind.
 
+## Vertiefung
+- Die Wende muss man geübt haben. Ein unsauberes Manöver kostet im Ernstfall mehr Zeit als eine saubere Wende mit etwas Umweg.
+- Bei Auskühlung ist die Bergung über Leiter oder Bergeleine oft sicherer als das Heraufziehen an Bord über die Reling. Dafür den Schiffsführer früh informieren.
+
 > Merksatz: Rufen, zeigen, markieren, dann manövrieren. Wer die Person aus den Augen verliert, verliert sie.
 `,
     quiz: {
@@ -666,6 +692,11 @@ Die **Kollisionsverhütungsregeln (KVR)** legen fest, wer ausweichen muss. Grund
 
 ## Im engen Fahrwasser
 Halte dich möglichst an der **rechten Seite** (Steuerbord) des Fahrwassers.
+
+## Vertiefung
+- Ein Segelboot, das den Motor laufen lässt, gilt als Maschinenfahrzeug. Das gilt auch, wenn der Motor nur zur Unterstützung läuft.
+- Zwei Segelboote: Haben beide den Wind auf verschiedenen Seiten, weicht das Boot mit dem Wind auf Backbord aus. Haben sie den Wind auf derselben Seite, weicht das luvseitige Boot aus.
+- Enges Fahrwasser: Ein Segelboot darf ein Fahrzeug nicht behindern, das nur innerhalb des Fahrwassers fahren kann.
 
 > Merksatz: Motor an heißt Maschine heißt Ausweichen. Ausweichen ist keine Schwäche, sondern Regel.
 `,
