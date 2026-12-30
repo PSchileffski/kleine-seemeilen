@@ -37,9 +37,35 @@ Im `body` gelten nur diese Auszeichnungen:
 
 Im Quiz ist `answer` der Index der richtigen Antwort (0-basiert). Keine Backticks im Text verwenden, da der Inhalt als Template-String steht.
 
-## Veröffentlichen (optional)
+## Veröffentlichen auf dem Gitserver
 
-Das Repo lässt sich als statische Seite ausliefern, zum Beispiel über GitHub Pages (Branch `main`, Ordner `/`) oder jeden anderen statischen Host.
+Gitea hat kein eingebautes Pages. Deshalb baut ein Gitea-Actions-Workflow die Seite und legt sie in ein Verzeichnis, das nginx ausliefert.
+
+**Ablauf bei jedem Push auf `main`** (`.gitea/workflows/pages.yml`):
+
+1. `scripts/build.sh`: prüft JavaScript und Inhaltsdaten, baut nach `public/`.
+2. `scripts/publish.sh`: kopiert `public/` nach `$PAGES_DIR` (Standard: `$HOME/pages/kleine-seemeilen` des Runner-Nutzers).
+
+Der Runner läuft im Host-Modus ohne root, daher kein sudo und kein apt im Workflow.
+
+**Einmalig auf dem Gitserver (mit sudo, manuell):**
+
+1. nginx-Block für den Pfad `/kleine-seemeilen/` in den Server-Block von `gitserver.fritz.box` (HTTPS) eintragen:
+
+   ```nginx
+   location /kleine-seemeilen/ {
+       alias /home/gitserver/pages/kleine-seemeilen/;
+       index index.html;
+   }
+   ```
+
+2. Damit nginx ins Verzeichnis gelangt, die Traverse-Berechtigung für den Home-Ordner setzen (ohne Auflisten): `sudo chmod 711 /home/gitserver`. Den Pfad an den tatsächlichen Home-Ordner des Runner-Nutzers anpassen.
+3. nginx neu laden: `sudo nginx -t && sudo systemctl reload nginx`.
+4. In Gitea prüfen, dass Actions für das Repo aktiviert sind (Einstellungen → Actions).
+
+Danach ist die Seite unter `https://gitserver.fritz.box/kleine-seemeilen/` erreichbar.
+
+**Lokal testen:** `scripts/build.sh` erzeugt `public/`, mit `PAGES_DIR=/pfad scripts/publish.sh` lässt sich in ein beliebiges Verzeichnis veröffentlichen.
 
 ## Lernplan (Vorschlag)
 

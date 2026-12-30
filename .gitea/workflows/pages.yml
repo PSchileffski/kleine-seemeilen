@@ -1,0 +1,22 @@
+name: Lernseite
+
+# Prüft und baut die Seite bei jeder Änderung und legt sie im Webverzeichnis des Gitea-Hosts ab.
+# Host-Runner (ubuntu-latest:host): kein Docker, kein apt, kein sudo.
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "style.css", "app.js", "content/**", "scripts/**", ".gitea/workflows/pages.yml"]
+  workflow_dispatch:
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prüfen und bauen
+        run: scripts/build.sh
+
+      - name: Veröffentlichen
+        run: scripts/publish.sh
