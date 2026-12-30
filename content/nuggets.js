@@ -1,4 +1,4 @@
-// Inhalt der Tidenhub-Nuggets. Jede Nugget ist ca. 5 Minuten Lesestoff plus Kurz-Check.
+// Inhalt der Lernseite „Kleine Seemeilen“. Jede Nugget ist ca. 5 Minuten Lesestoff plus Kurz-Check.
 // Format: body als Mini-Markdown (## Zwischenüberschrift, - Liste, > Merksatz, **fett**).
 // Keine Backticks im Text verwenden.
 

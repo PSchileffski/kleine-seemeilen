@@ -1,4 +1,4 @@
-# Tidenhub-Nuggets
+# Kleine Seemeilen
 
 Ein Nugget-Lernformat für den Segeltörn **Port Zeelande (Grevelingen) → Großenbrode** über Nordsee, Wattenmeer, Helgoland, Elbe und Nord-Ostsee-Kanal.
 
