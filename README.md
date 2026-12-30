@@ -2,6 +2,11 @@
 
 Ein Nugget-Lernformat für den Segeltörn **Port Zeelande (Grevelingen) → Großenbrode** über Nordsee, Wattenmeer, Helgoland, Elbe und Nord-Ostsee-Kanal.
 
+**Live ansehen:**
+
+- GitHub Pages: https://pschileffski.github.io/kleine-seemeilen/
+- Gitserver (nur im Heimnetz): http://git.schileffski.de:8083/
+
 28 Nuggets à ca. 5 Minuten, jede mit einem Kurz-Check. Gesamt ca. 2,5 Stunden Lesestoff.
 
 ## Öffnen
