@@ -47,7 +47,7 @@ Die Strecke ist mehrere hundert Seemeilen lang und wird mehrtägig gefahren. Die
     id: "n02", module: "m1", title: "Rollen an Bord", minutes: 5,
     body: `
 ## Der Skipper trägt die Verantwortung
-An Bord gibt es eine klare Rangfolge. Der **Schiffsführer** (Skipper) entscheidet über Kurs, Segel, Hafen und Wetterabbruch, auch wenn er nicht der Eigner ist. Dein Stiefvater ist hier die Instanz.
+An Bord gibt es eine klare Rangfolge. Der **Schiffsführer** (Skipper) entscheidet über Kurs, Segel, Hafen und Wetterabbruch, auch wenn er nicht der Eigner ist. Der Skipper ist hier die Instanz.
 
 ## Deine Rolle als Crew
 - Du arbeitest als **Vorschiff** oder **Winschmann** (Leinen, Winschen, Fender), je nach Situation.
@@ -581,7 +581,7 @@ Bei Deck-Arbeit grundsätzlich eine Rettungsweste tragen, zusätzlich bei Schlec
 - **Handy** in einer wasserdichten Tasche.
 
 ## Vor dem Törn
-Mit dem Stiefvater gemeinsam eine Checkliste durchgehen: Funktionstests, Verfallsdaten der Pyrotechnik, Batterien, Notfallnummern.
+Gemeinsam mit dem Skipper eine Checkliste durchgehen: Funktionstests, Verfallsdaten der Pyrotechnik, Batterien, Notfallnummern.
 
 > Merksatz: Ausrüstung, die du nicht kennst, nützt im Ernstfall nichts. Einmal üben.
 `,
@@ -779,7 +779,7 @@ Kanalvorschriften, Funkkanäle und Schleusenzeiten ändern sich. Vor der Fahrt d
       q: "Ab welcher Motorleistung braucht man in deutschen Gewässern den SBF See?",
       options: ["Ab 5 kW", "Über 15 kW", "Ab 100 kW"],
       answer: 1,
-      why: "Die Schwelle liegt bei mehr als 15 kW (ca. 20 PS). Ob und für wen das gilt, mit dem Stiefvater abklären."
+      why: "Die Schwelle liegt bei mehr als 15 kW (ca. 20 PS). Ob und für wen das gilt, mit dem Skipper abklären."
     }
   }
 
