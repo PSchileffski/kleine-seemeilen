@@ -48,22 +48,11 @@ Gitea hat kein eingebautes Pages. Deshalb baut ein Gitea-Actions-Workflow die Se
 
 Der Runner läuft im Host-Modus ohne root, daher kein sudo und kein apt im Workflow.
 
-**Einmalig auf dem Gitserver (mit sudo, manuell):**
+**Einmalig auf dem Gitserver (mit sudo, bereits eingerichtet):**
 
-1. nginx-Block für den Pfad `/kleine-seemeilen/` in den Server-Block von `gitserver.fritz.box` (HTTPS) eintragen:
+Der Gitserver liefert statische Seiten über eigene nginx-Ports aus, wie die bestehenden Seiten auf 8081 und 8082. Die Seite liegt in `/etc/nginx/sites-available/kleine-seemeilen` (Port 8083, Root `/home/gitserver/pages/kleine-seemeilen`) und ist nach `sites-enabled` verlinkt. Der Home-Ordner ist bereits so berechtigt (`711`), dass nginx hineinkommt.
 
-   ```nginx
-   location /kleine-seemeilen/ {
-       alias /home/gitserver/pages/kleine-seemeilen/;
-       index index.html;
-   }
-   ```
-
-2. Damit nginx ins Verzeichnis gelangt, die Traverse-Berechtigung für den Home-Ordner setzen (ohne Auflisten): `sudo chmod 711 /home/gitserver`. Den Pfad an den tatsächlichen Home-Ordner des Runner-Nutzers anpassen.
-3. nginx neu laden: `sudo nginx -t && sudo systemctl reload nginx`.
-4. In Gitea prüfen, dass Actions für das Repo aktiviert sind (Einstellungen → Actions).
-
-Danach ist die Seite unter `https://gitserver.fritz.box/kleine-seemeilen/` erreichbar.
+Danach ist die Seite unter `http://gitserver.fritz.box:8083/` erreichbar.
 
 **Lokal testen:** `scripts/build.sh` erzeugt `public/`, mit `PAGES_DIR=/pfad scripts/publish.sh` lässt sich in ein beliebiges Verzeichnis veröffentlichen.
 
