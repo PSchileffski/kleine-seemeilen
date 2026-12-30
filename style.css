@@ -141,3 +141,30 @@ button:hover, .btn:hover { filter: brightness(1.08); }
   font-size: 13px;
   color: var(--muted);
 }
+
+/* Handys: größere Schrift und Tap-Ziele, Abstände enger, Navigation untereinander */
+@media (max-width: 600px) {
+  body { font-size: 18px; line-height: 1.55; }
+  .top { padding: 12px 14px; }
+  .top .brand { font-size: 18px; }
+  main { padding: 14px; }
+  h1 { font-size: 23px; }
+  h2 { font-size: 19px; }
+  h3 { font-size: 17px; }
+  .hero, .module { padding: 14px 16px; }
+  .body { padding: 4px 16px 12px; }
+  .quiz { padding: 4px 16px 16px; }
+  .quiz label { padding: 11px 10px; font-size: 17px; }
+  .list li { padding: 10px 0; }
+  .list li a { font-size: 17px; }
+  .min { font-size: 13px; }
+  .fig { padding: 10px 8px 8px; margin-left: -4px; margin-right: -4px; }
+  .fig figcaption { font-size: 14px; }
+  .timer { flex-wrap: wrap; gap: 8px; }
+  #clock { font-size: 20px; }
+  button, .btn { padding: 12px 18px; font-size: 17px; }
+  .pn { flex-direction: column; gap: 10px; }
+  .pn a { max-width: 100%; }
+  .pn a:last-child { text-align: left; }
+  .foot { padding: 0 14px 24px; }
+}
