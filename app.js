@@ -17,19 +17,27 @@
 
   const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 
-  // Mini-Markdown: ## Überschrift, - Liste, > Merksatz, Absätze
+  // Mini-Markdown: ## Überschrift, - Liste, 1. nummerierte Liste, > Merksatz, Absätze
   function md(src) {
     const out = [];
     let list = null;
+    let listTag = null;
     let para = [];
     const flushPara = () => {
       if (para.length) { out.push("<p>" + inline(para.join(" ")) + "</p>"); para = []; }
     };
     const flushList = () => {
       if (list) {
-        out.push("<ul>" + list.map((li) => "<li>" + inline(li) + "</li>").join("") + "</ul>");
+        out.push("<" + listTag + ">" + list.map((li) => "<li>" + inline(li) + "</li>").join("") + "</" + listTag + ">");
         list = null;
+        listTag = null;
       }
+    };
+    const addItem = (tag, text) => {
+      flushPara();
+      if (listTag !== tag) flushList();
+      if (!list) { list = []; listTag = tag; }
+      list.push(text);
     };
     for (const raw of src.trim().split("\n")) {
       const line = raw.trim();
@@ -41,9 +49,9 @@
         flushPara(); flushList();
         out.push('<div class="merk">' + inline(line.slice(2)) + "</div>");
       } else if (line.startsWith("- ")) {
-        flushPara();
-        if (!list) list = [];
-        list.push(line.slice(2));
+        addItem("ul", line.slice(2));
+      } else if (/^\d+\.\s/.test(line)) {
+        addItem("ol", line.replace(/^\d+\.\s/, ""));
       } else {
         flushList();
         para.push(line);

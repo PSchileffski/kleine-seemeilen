@@ -7,7 +7,7 @@ Ein Nugget-Lernformat für den Segeltörn **Port Zeelande (Grevelingen) → Gro�
 - GitHub Pages: https://pschileffski.github.io/kleine-seemeilen/
 - Gitserver (nur im Heimnetz): http://git.schileffski.de:8083/
 
-28 Nuggets à ca. 5 Minuten, jede mit einem Kurz-Check. Gesamt ca. 2,5 Stunden Lesestoff.
+36 Nuggets à ca. 5 Minuten in 7 Modulen, jede mit einem Kurz-Check. Dazu 10 Checklisten für typische Situationen an Bord. Gesamt ca. 3 Stunden Lesestoff.
 
 ## Öffnen
 
@@ -18,29 +18,35 @@ Der Lernfortschritt wird im Browser (localStorage) gespeichert, nicht auf einem 
 ## Aufbau
 
 ```
-index.html        Oberfläche (Übersicht, Nugget-Ansicht, Timer, Quiz)
-style.css        Design
-app.js           Logik: Rendering, Fortschritt, Timer, Quiz
-content/nuggets.js   Inhalt: Module und Nuggets
-.nojekyll        Für GitHub Pages (verhindert Jekyll-Verarbeitung)
+index.html               Oberfläche (Übersicht, Nugget-Ansicht, Checklisten, Timer, Quiz)
+style.css                Design, Handy-Ansicht und Druckansicht
+app.js                   Logik: Rendering, Fortschritt, Timer, Quiz, Checklisten
+content/nuggets.js       Gerüst: Module und Liste der Nuggets
+content/modules/m1.js    Nuggets Modul 1 bis m7.js Nuggets Modul 7
+content/figures.js       Skizzen (SVG) zu einzelnen Nuggets
+content/checklists.js    Checklisten für Bord
+scripts/                 Build, Veröffentlichung und Inhaltsprüfung
+.nojekyll                Für GitHub Pages (verhindert Jekyll-Verarbeitung)
 ```
 
 ## Inhalt ändern
 
-In `content/nuggets.js` gibt es zwei Listen:
+Die Nuggets stehen je Modul in `content/modules/mX.js`. Jede Datei hängt ihre Nuggets an `window.NUGGETS` an. Die Reihenfolge der Dateien steht in `index.html` und in `scripts/check-content.js`.
 
-- `MODULES`: id, title, intro
-- `NUGGETS`: id, module, title, minutes, body, quiz
+Ein Nugget hat diese Felder: `id`, `module`, `title`, `minutes`, `body`, `quiz`. Die IDs bleiben stabil, weil der Lernfortschritt im Browser daran hängt. Neue Nuggets bekommen eine neue ID.
 
 Im `body` gelten nur diese Auszeichnungen:
 
 - `## Überschrift`
-- `- Listenpunkt`
+- `- Listenpunkt` (Aufzählung)
+- `1. Schritt` (nummerierte Liste)
 - `> Merksatz:` (gelbe Box)
 - `**fett**`
 - Leerzeile = neuer Absatz
 
-Im Quiz ist `answer` der Index der richtigen Antwort (0-basiert). Keine Backticks im Text verwenden, da der Inhalt als Template-String steht.
+Im Quiz ist `answer` der Index der richtigen Antwort (0-basiert). Keine Backticks im Text verwenden, außer als Template-String-Begrenzung.
+
+Vor dem Commit prüfen: `node scripts/check-content.js`
 
 ## Veröffentlichen auf dem Gitserver
 

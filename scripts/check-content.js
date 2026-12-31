@@ -1,12 +1,17 @@
-// Prüft die Inhaltsdaten in content/nuggets.js. Aufruf: node scripts/check-content.js
+// Prüft die Inhaltsdaten: content/nuggets.js (Gerüst) und content/modules/m1.js bis m7.js.
+// Aufruf: node scripts/check-content.js
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
 
-const file = path.join(__dirname, "..", "content", "nuggets.js");
+const content = path.join(__dirname, "..", "content");
+const files = ["nuggets.js", ...["m1", "m2", "m3", "m4", "m5", "m6", "m7"].map((m) => path.join("modules", m + ".js"))];
 const ctx = { window: {} };
 vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(file, "utf8"), ctx, { filename: file });
+for (const f of files) {
+  const file = path.join(content, f);
+  vm.runInContext(fs.readFileSync(file, "utf8"), ctx, { filename: file });
+}
 
 const MODULES = ctx.window.MODULES || [];
 const NUGGETS = ctx.window.NUGGETS || [];
@@ -20,6 +25,7 @@ for (const n of NUGGETS) {
   if (!n.quiz || !(n.quiz.answer >= 0 && n.quiz.answer < n.quiz.options.length)) errors.push(`Quiz-Antwort ungültig bei ${n.id}`);
   if (n.body.includes("`")) errors.push(`Backtick im Text bei ${n.id}`);
   if (!n.minutes) errors.push(`keine Minutenangabe bei ${n.id}`);
+  if (n.body.length < 1500) errors.push(`Text kurz (${n.body.length} Zeichen) bei ${n.id}`);
 }
 
 if (errors.length) {
