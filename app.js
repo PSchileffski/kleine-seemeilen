@@ -2,11 +2,14 @@
   "use strict";
 
   const KEY = "tidenhub.done.v1";
+  const CHECK_KEY = "kleine-seemeilen.checks.v1";
   const app = document.getElementById("app");
   const done = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
+  let checks = JSON.parse(localStorage.getItem(CHECK_KEY) || "{}");
   let timer = null;
 
   const save = () => localStorage.setItem(KEY, JSON.stringify([...done]));
+  const saveChecks = () => localStorage.setItem(CHECK_KEY, JSON.stringify(checks));
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -54,6 +57,8 @@
   const idxOf = (id) => NUGGETS.findIndex((n) => n.id === id);
   const nextOpen = () => NUGGETS.find((n) => !done.has(n.id));
   const fmt = (s) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  const listById = (id) => (window.CHECKLISTS || []).find((c) => c.id === id);
+  const checkedIn = (listId) => new Set(checks[listId] || []);
 
   function dashboard() {
     const total = NUGGETS.length;
@@ -68,6 +73,7 @@
       (next
         ? '<a class="btn" href="#' + next.id + '">Heute dran: ' + esc(next.title) + " →</a>"
         : '<p class="ok">Alle Nuggets durch. Jetzt wiederholen: Kurz-Checks nochmal machen, Modul 3 und 6 besonders.</p>') +
+      '<p><a class="btn btn-alt" href="#checklisten">Checklisten für Bord →</a></p>' +
       "</section>";
 
     for (const m of MODULES) {
@@ -112,6 +118,55 @@
       (prev ? '<a href="#' + prev.id + '">← ' + esc(prev.title) + "</a>" : "<span></span>") +
       (next ? '<a href="#' + next.id + '">' + esc(next.title) + " →</a>" : "<span></span>") +
       "</nav></article>";
+  }
+
+  function checklistIndex() {
+    const lists = window.CHECKLISTS || [];
+    return '<p class="crumb"><a href="#">← Übersicht</a> · Checklisten</p>' +
+      "<h1>Checklisten für Bord</h1>" +
+      '<p class="intro">Für typische Situationen. Der Fortschritt wird im Browser gespeichert. Zum Ausdrucken gibt es in jeder Liste einen Drucken-Button.</p>' +
+      '<ol class="list cl-index">' + lists.map((l) => {
+        const d = checkedIn(l.id).size;
+        return '<li class="' + (d === l.items.length ? "is-done" : "") + '">' +
+          '<a href="#' + l.id + '">' + (d === l.items.length ? "✓ " : "") + esc(l.title) + "</a>" +
+          '<span class="min">' + d + "/" + l.items.length + "</span></li>";
+      }).join("") + "</ol>" +
+      '<p class="sicherheit">Die Listen ersetzen weder Seekarte, Gezeitentafel, Kanalvorschrift noch die Anweisungen des Schiffsführers.</p>';
+  }
+
+  function checklistView(l) {
+    const set = checkedIn(l.id);
+    return '<p class="crumb no-print"><a href="#checklisten">← Checklisten</a></p>' +
+      "<h1>" + esc(l.title) + "</h1>" +
+      '<p class="intro">' + esc(l.intro) + "</p>" +
+      '<p class="cl-progress"><strong id="cl-count">' + set.size + "</strong> von " + l.items.length + " erledigt</p>" +
+      '<ul class="checklist">' + l.items.map((t, i) =>
+        '<li><label><input type="checkbox" data-i="' + i + '"' + (set.has(i) ? " checked" : "") + "> " + esc(t) + "</label></li>"
+      ).join("") + "</ul>" +
+      '<p class="actions no-print"><button id="cl-print">Drucken</button> ' +
+      '<button id="cl-reset" class="secondary">Liste zurücksetzen</button></p>';
+  }
+
+  function bindChecklist(l) {
+    const count = document.getElementById("cl-count");
+    app.querySelectorAll('input[type="checkbox"][data-i]').forEach((box) => {
+      box.addEventListener("change", () => {
+        const i = Number(box.dataset.i);
+        const set = checkedIn(l.id);
+        if (box.checked) set.add(i); else set.delete(i);
+        checks[l.id] = [...set].sort((a, b) => a - b);
+        saveChecks();
+        count.textContent = set.size;
+      });
+    });
+    document.getElementById("cl-print").addEventListener("click", () => window.print());
+    document.getElementById("cl-reset").addEventListener("click", () => {
+      if (confirm("Diese Liste zurücksetzen?")) {
+        delete checks[l.id];
+        saveChecks();
+        render();
+      }
+    });
   }
 
   function bindNugget(n) {
@@ -163,9 +218,21 @@
 
   function render() {
     clearInterval(timer);
-    const n = byId(location.hash.slice(1));
-    app.innerHTML = n ? nuggetView(n) : dashboard();
-    if (n) bindNugget(n); else bindDashboard();
+    const hash = location.hash.slice(1);
+    const n = byId(hash);
+    const cl = listById(hash);
+    if (n) {
+      app.innerHTML = nuggetView(n);
+      bindNugget(n);
+    } else if (hash === "checklisten") {
+      app.innerHTML = checklistIndex();
+    } else if (cl) {
+      app.innerHTML = checklistView(cl);
+      bindChecklist(cl);
+    } else {
+      app.innerHTML = dashboard();
+      bindDashboard();
+    }
     window.scrollTo(0, 0);
   }
 

@@ -130,6 +130,16 @@ button:hover, .btn:hover { filter: brightness(1.08); }
 .pn { display: flex; justify-content: space-between; gap: 12px; margin: 24px 0; font-size: 15px; }
 .pn a { max-width: 48%; }
 
+.btn-alt { background: var(--navy); }
+button.secondary { background: #8a96a3; }
+.sicherheit { font-size: 13px; color: var(--muted); margin-top: 18px; }
+.cl-progress { font-size: 15px; color: var(--navy); }
+.checklist { list-style: none; padding: 0; margin: 14px 0; background: #fff; border-radius: 14px; box-shadow: 0 1px 3px #0002; }
+.checklist li { border-top: 1px solid var(--foam); }
+.checklist li:first-child { border-top: 0; }
+.checklist label { display: flex; gap: 12px; align-items: flex-start; padding: 12px 16px; cursor: pointer; }
+.checklist input[type="checkbox"] { margin-top: 5px; width: 18px; height: 18px; flex: 0 0 auto; accent-color: var(--ok); }
+
 .reset { text-align: center; margin-top: 24px; }
 .reset button { background: #8a96a3; }
 .ok { color: var(--ok); }
@@ -140,6 +150,16 @@ button:hover, .btn:hover { filter: brightness(1.08); }
   padding: 0 20px 30px;
   font-size: 13px;
   color: var(--muted);
+}
+
+/* Drucken: nur Inhalt, ohne Navigation und Buttons */
+@media print {
+  body { background: #fff; font-size: 12pt; }
+  .top, .foot, .no-print, button, .btn { display: none !important; }
+  main { max-width: none; padding: 0; }
+  .module, .hero, .body, .quiz, .fig, .checklist { box-shadow: none; }
+  .checklist label { padding: 6px 0; }
+  .checklist input[type="checkbox"] { accent-color: #000; }
 }
 
 /* Handys: größere Schrift und Tap-Ziele, Abstände enger, Navigation untereinander */
