@@ -4,25 +4,25 @@ window.NUGGETS.push(
   {
     id: "n01", module: "m1", title: "Eure Route im Überblick", minutes: 5,
     body: `
-Die Strecke führt von Zeeland über die Nordsee bis an die Ostsee. Sie ist mehrere hundert Seemeilen lang und wird in mehreren Etappen gefahren. Die Namen unten stammen aus den Wegpunkten eurer Navionics-Route (Kürzel wie VLIE, BORK, HELG). Die Reihenfolge ist:
+Die Strecke führt vom Grevelingen in Zeeland über das niederländische Deltagebiet, entlang der holländischen Küste, nördlich um die Watteninseln, über die Deutsche Bucht und die Elbe in den Nord-Ostsee-Kanal und weiter in die Ostsee. Die Wegpunkte eurer Routendatei (Kürzel wie VLIE, BORK, HELG) markieren zehn Etappen. Zusammen sind es rund 450 Seemeilen, also etwa 830 Kilometer.
 
-## Die Stationen im Einzelnen
-- **Port Zeelande, Grevelingen (Zeeland):** Ausgangspunkt im Binnen-Salzwassersee der Deltaküste. Die Grevelingen sind über Verbindungen mit der offenen See verbunden. Vor dem Auslaufen den Hafenmeister und die Zufahrt prüfen.
-- **Stellendam und der Haringvliet-Bereich:** Erste Etappe entlang der niederländischen Küste. Hier gibt es Schleusen, Brücken und Strömungsstellen, die im aktuellen Revierfunk stehen.
-- **IJmuiden:** Eine der größten Hafeneinfahrten Europas mit viel Berufsschifffahrt und großen Schleusen. Einfahrten sind meist ruhig, aber der Verkehr ist dicht. Kanal und Tonnen gut beobachten.
-- **Den Helder und das Marsdiep:** Die Passage zwischen Den Helder und Texel ist für kräftige Strömung bekannt. Wer hier gegen den Strom fährt, kommt kaum voran.
-- **Vlie (Wattfahrwasser bei Vlieland und Terschelling):** Das Wattfahrwasser ist eng, mit Sandbänken und Prielen. Die Tonnen zeigen die Fahrrinne, außerhalb davon kann es flach werden.
-- **Borkum und die Ostfriesischen Inseln:** Die Außenstrecke führt an den Inseln vorbei. Die Inseln bieten Schutz vor Wind und Welle, die Abschnitte zwischen ihnen sind offen.
-- **Helgoland:** Hochseeinsel in der Deutschen Bucht. Hier kann der Seegang auch bei moderatem Wind hoch sein, weil die Insel frei im Meer liegt.
-- **Cuxhaven und die Elbmündung:** Starker Verkehr, Lotsenstation und ein kräftiger Ebbstrom. Die Elbe ist ein eigenes Revier mit eigenen Regeln.
-- **Brunsbüttel und der Nord-Ostsee-Kanal (NOK):** Der Kanal ist ca. 98 km lang. Er ist künstlich angelegt, hat Schleusen und keine Gezeiten im eigentlichen Sinne.
-- **Holtenau, Kieler Bucht, Großenbrode:** Am Kanalausgang beginnt die Ostsee. Der Wind und die Welle sind hier anders als in der Nordsee, oft kürzer und aus wechselnden Richtungen.
+## Die zehn Etappen
+1. **Zeelande bis Stellendam (ca. 40 sm):** Start im Grevelingen. Dann durch die Gewässer des Deltagebiets, mit Brücken, Schleusen und Strömungsstellen, bis Stellendam an der Haringvlietmündung. Öffnungszeiten und Regeln der Brücken und Schleusen vorher im aktuellen Revierfunk prüfen.
+2. **Stellendam bis IJmuiden (ca. 53 sm):** Aus der Haringvlietmündung hinaus auf die Nordsee und nach Norden entlang der holländischen Küste. IJmuiden hat einen Wegpunkt am Hafen, das ist ein möglicher Etappenstopp. Dort ist viel Berufsschifffahrt unterwegs.
+3. **IJmuiden bis Den Helder (ca. 35 sm):** Weiter entlang der Küste nach Norden bis zum Hafen-Wegpunkt Den Helder. Die Route fährt nicht durch das Marsdiep. Die Strömung dort ist aber stark und gehört zum Verständnis der Gegend.
+4. **Den Helder bis Vlie (ca. 33 sm):** Nach Norden an Texel vorbei, dann in das Seegatt der Vlie zwischen Vlieland und Terschelling. Hier zählen Strom und die Tonnen des Fahrwassers.
+5. **Vlie bis Borkum (ca. 75 sm):** Aus der Vlie hinaus auf die Nordsee, nördlich der Watteninseln nach Osten, dann zum Wegpunkt Borkum. Dieser Abschnitt liegt im Bereich eines Verkehrstrennungsgebiets. Die genaue Lage steht in der Seekarte (siehe Nugget zu Verkehrstrennungsgebieten).
+6. **Borkum bis Helgoland (ca. 76 sm):** Von Borkum zunächst nach Norden, dann auf die offene Deutsche Bucht und nach Nordosten zu Helgoland. Das ist die längste Etappe ohne Schutz vor Wind und Welle.
+7. **Helgoland bis Cuxhaven (ca. 35 sm):** Südlich in die Elbmündung. Ziel ist der Hafen Cuxhaven. Hier treffen Gezeitenstrom und Schiffsverkehr zusammen.
+8. **Cuxhaven bis Brunsbüttel (ca. 16 sm):** Elbaufwärts. Mit dem Flutstrom kommt man leichter voran, der Ebbstrom läuft euch entgegen.
+9. **Brunsbüttel bis Holtenau (ca. 53 sm, 98 km):** Der Nord-Ostsee-Kanal mit Schleusen in Brunsbüttel und Holtenau. Der Kanal hat keine Gezeiten im eigentlichen Sinne.
+10. **Holtenau bis Großenbrode (ca. 40 sm):** Nach der Schleuse Holtenau durch die Kieler Förde in die Kieler Bucht, dann nach Osten in Richtung Fehmarnsund und an der Küste entlang bis Großenbrode. Die Durchfahrtshöhe der Fehmarnsundbrücke vorher prüfen.
 
 ## Warum die Reihenfolge wichtig ist
-Die Strecke besteht aus Engstellen und offenen Strecken. Die Engstellen (Zeeland, IJmuiden, Den Helder, Vlie, Elbe, Kanal) entscheiden über die Tagesplanung, weil dort Strom, Tiefe und Verkehr zusammenkommen. Die offenen Strecken (Nordsee zwischen den Inseln und Helgoland) entscheiden über das Wetter.
+Die Strecke besteht aus Engstellen und offenen Strecken. Die Engstellen (Deltagebiet, IJmuiden, Den Helder, Vlie, Elbe, Nord-Ostsee-Kanal, Fehmarnsund) entscheiden über die Tagesplanung, weil dort Strom, Tiefe, Brücken und Verkehr zusammenkommen. Die offenen Strecken (Stellendam bis IJmuiden, Vlie bis Borkum, Borkum bis Helgoland) entscheiden über das Wetter.
 
 ## Zeitbedarf
-Für die gesamte Strecke braucht man mehrere Tage. In der Praxis wird daraus oft eine ganze Woche, weil man Wetterfenster abwartet. Plane daher immer einen Pufferstag ein.
+Bei 45 Seemeilen am Tag, wie im Etappenbeispiel des Navigationsnuggets, braucht man rund zehn Fahrtage ohne Wetterpausen. In der Praxis wird daraus oft eine ganze Woche oder mehr, weil man Wetterfenster abwartet. Plane daher mindestens einen Pufferstag ein.
 
 ## Begriffe, die dir auf der Strecke begegnen
 - **Wattenmeer:** Die Gezeitenzone zwischen Festland, Inseln und offener See. Bei Niedrigwasser fällt sie großflächig trocken.

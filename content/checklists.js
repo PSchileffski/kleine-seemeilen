@@ -156,7 +156,7 @@ window.CHECKLISTS = [
       "Mit mehreren Leinen festgemacht, Spannung nachgeprüft",
       "Motor aus, Gas zu, Strom und Wasser angeschlossen",
       "Logbuch ergänzt: Ankunft, Position, Zeit",
-      "Hafenmeister und Anmeldung erledigt"
+      "Zielhafen: Einfahrt, Wassertiefe und Strom bei der Ankunft geprüft"
     ]
   }
 

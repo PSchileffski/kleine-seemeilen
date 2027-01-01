@@ -128,7 +128,7 @@ Ein **Stromatlas** zeigt Richtung und Geschwindigkeit des Stroms, meist in Pfeil
 4. Im Zweifel mehr Zeit einplanen als gedacht. Strom und Wind verschieben Pläne schnell.
 
 ## Route
-Die Elbmündung (Ebbstrom stromab), das Marsdiep bei Den Helder (sehr kräftige Strömung), das Umfeld von Helgoland und die Kanaleinfahrten sind die wichtigsten Stellen. Plane diese Abschnitte mit Strom in deine Richtung oder warte auf die Kenterung.
+Die Elbmündung (Ebbstrom stromab), die Hafeneinfahrt Den Helder am Marsdiep (kräftige Strömung), das Umfeld von Helgoland und die Kanaleinfahrten sind die wichtigsten Stellen. Plane diese Abschnitte mit Strom in deine Richtung oder warte auf die Kenterung.
 
 > Merksatz: Gegenstrom und Gegenwind zusammen sind gefährlich. Plane die Engstelle so, dass der Strom mit dir läuft oder im Stillstand ist.
 `,
@@ -171,7 +171,7 @@ Beispiel: Tiefgang 1,8 m, Sicherheit 0,5 m, also werden 2,3 m Wasser gebraucht. 
 - **Flussmündungen wie die Elbe:** Hier zählt der Strom mehr als die Tiefe. Die Kenterung bietet das Fenster.
 
 ## Route-Bezug
-Engstellen eurer Strecke sind die Einfahrten in den Niederlanden (IJmuiden, Den Helder), das Wattfahrwasser beim Vlie, die Elbe sowie die Kanaleinfahrten bei Brunsbüttel und Holtenau. Dort lohnt sich die sorgfältigste Zeitplanung.
+Engstellen eurer Strecke sind das Deltagebiet in den Niederlanden, die Hafen-Etappen IJmuiden und Den Helder, das Seegatt der Vlie, die Elbe sowie die Kanaleinfahrten bei Brunsbüttel und Holtenau. Dort lohnt sich die sorgfältigste Zeitplanung.
 
 ## Puffer und Ausweichen
 Plane für jede Engstelle einen Zeitpuffer ein, zum Beispiel eine Stunde vor oder nach dem Fenster. Wenn das Fenster knapp wird, muss es eine Alternative geben: einen Hafen, einen Ankerplatz oder das nächste Fenster am Folgetag.

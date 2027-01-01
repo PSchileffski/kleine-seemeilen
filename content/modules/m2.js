@@ -129,7 +129,7 @@ Die Reffs vorab an Land einmal durchspielen. Im Ernstfall sollte jede Person wis
 Im Hafen ist der Motor das wichtigste Werkzeug. Wer die Kräfte kennt, die auf das Boot wirken, kann Manöver planen statt zu hoffen. Die Hafen-Manöver sind schwieriger als das Segeln auf offener See, weil wenig Platz ist und jede Bewegung sichtbar wird.
 
 ## Die Kräfte, die wirken
-- **Propellerwalk:** Bei Rückwärtsfahrt zieht das Heck bei den meisten Booten mit Rechtsdrehschraube nach **Backbord**. Bei Vorwärtsfahrt ist der Effekt kleiner. Beobachte, wie sich euer Boot verhält, und plane danach.
+- **Radeffekt (Propellerwalk):** Bei Rückwärtsfahrt zieht das Heck bei den meisten Booten mit Rechtsdrehschraube nach **Backbord**. Bei Vorwärtsfahrt ist der Effekt kleiner. Beobachte, wie sich euer Boot verhält, und plane danach.
 - **Ruderwirkung:** Das Ruder wirkt nur, wenn das Wasser am Ruderblatt vorbeiströmt, also bei Fahrt. Im Stand oder bei sehr langsamer Fahrt bringt das Ruder kaum etwas.
 - **Wind:** Die Aufbauten wirken wie ein Segel. Starker Seitenwind dominiert das Manöver, das Boot dreht oder treibt ab.
 - **Strom:** In Häfen und Einfahrten kann der Strom stärker sein als der Wind. Das Boot treibt dann im Strom ab, obwohl der Motor läuft.

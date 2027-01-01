@@ -21,8 +21,8 @@ window.FIGURES = {
 <text x="60" y="440">Holtenau</text><text x="60" y="485">Großenbrode</text>
 </g>
 <g font-size="12" fill="#5b6876">
-<text x="60" y="49">Start, Grevelingen</text><text x="60" y="94">Haringvliet-Bereich</text><text x="60" y="139">Große Hafeneinfahrt</text>
-<text x="60" y="184">Marsdiep, starker Strom</text><text x="60" y="229">Wattfahrwasser</text><text x="60" y="274">Ostfriesische Inseln</text>
+<text x="60" y="49">Start im Grevelingen</text><text x="60" y="94">Deltagebiet, Küste bei Stellendam</text><text x="60" y="139">IJmuiden, Etappenstopp</text>
+<text x="60" y="184">Den Helder, Hafen-Etappe</text><text x="60" y="229">Vlie (Seegatt)</text><text x="60" y="274">Nördlich der Watteninseln</text>
 <text x="60" y="319">Hochsee, Seegang</text><text x="60" y="364">Elbmündung, Ebbstrom</text><text x="60" y="409">Eingang NOK, ca. 98 km Kanal</text>
 <text x="60" y="454">Ausgang NOK</text><text x="60" y="499">Ziel an der Ostsee</text>
 </g>

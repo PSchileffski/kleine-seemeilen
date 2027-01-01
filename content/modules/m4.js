@@ -160,7 +160,7 @@ Eine dritte Peilung dient als Kontrolle. Wenn die drei Linien kein kleines Dreie
 Ein Törn ist eine Kette aus Etappen. Jede Etappe braucht ein Ziel, einen Zeitplan, einen Plan B und eine Dokumentation. Wer Etappen sauber plant, kommt an, auch wenn das Wetter nicht mitspielt.
 
 ## Vom Ziel rückwärts denken
-1. **Gesamtstrecke:** Grevelingen bis Großenbrode, mehrere hundert Seemeilen, mehrtägig.
+1. **Gesamtstrecke:** Grevelingen bis Großenbrode, rund 450 Seemeilen in zehn Etappen, mehrtägig.
 2. **Tagesetappen:** Realistisch sind 40 bis 60 Seemeilen pro Tag, je nach Wetter und Motor-Einsatz. Mit Motor fährt die Bavaria meist um 6 Knoten, unter Segeln oft 4 bis 5 Knoten.
 3. **Zeit berechnen:** Distanz geteilt durch Geschwindigkeit ergibt die Fahrzeit. 50 Seemeilen bei 5 Knoten sind 10 Stunden.
 4. **Hafenstopps und Tidenfenster:** Für jede Engstelle festlegen, wann sie erreicht werden soll.
@@ -214,7 +214,7 @@ Das GPS (Global Positioning System) bestimmt die Position über Satellitensignal
 Der Plotter zeigt die elektronische Seekarte. Er kann Route, Tiefe, Position und Tonnen darstellen.
 - **Kartenquelle prüfen:** Elektronische Karten sind nur so aktuell wie ihre letzte Aktualisierung. Die Aktualisierung regelmäßig durchführen.
 - **Zoom und Maßstab:** Bei großem Maßstab die Details sichtbar machen. Bei kleinem Maßstab fehlen Tonnen und Untiefen.
-- **Tiefenanzeige:** Das Echolot misst oft bis zum Geber am Rumpf, nicht bis zum Kiel. Den Versatz (Offset) im Gerät einstellen, sonst weichen die Werte um den Tiefgang ab.
+- **Tiefenanzeige:** Das Echolot misst oft bis zum Geber am Rumpf, nicht bis zum Kiel. Den Versatz im Gerät einstellen, sonst weichen die Werte um den Tiefgang ab.
 - **Route:** Eine geplante Route kann der Plotter führen. Die Route ersetzt aber nicht die Sicht auf das Wasser.
 
 ## AIS
@@ -232,7 +232,7 @@ Radar erkennt Objekte durch Reflexion. Metallische Schiffe reflektieren gut, Hol
 - Position mit einer Peilung auf eine Tonne kontrollieren.
 - Wenn Werte zusammenbrechen, auf Papier umschalten.
 
-## Backup
+## Reserve
 Papierkarte und Kompass immer an Bord, auch wenn der Plotter alles zeigt. Batterien und Stromversorgung im Blick behalten. Ein Akku-Plotter fällt aus, wenn die Batterie leer ist.
 
 > Merksatz: Elektronik zeigt, was sie berechnet, nicht, was wirklich ist. Vergleiche jeden Wert mit einer zweiten Quelle.

@@ -74,7 +74,7 @@ Mann über Bord ist der Notfall, der auf Segelbooten am schnellsten entscheidet.
 
 ## Bergung
 - **Leiter:** Eine Badeleiter oder Bootsleiter am Heck ist das Standardmittel. Die Person muss sich selbst helfen können.
-- **Lifesling oder Bergeleine:** Eine Leine mit Schlinge, mit der die Person am Boot angebunden und herangezogen wird.
+- **Bergeschlinge (Lifesling) oder Bergeleine:** Eine Leine mit Schlinge, mit der die Person am Boot angebunden und herangezogen wird.
 - **Crew-Sicherung:** Die Person, die die Bergung macht, ist selbst gesichert. Lifebelt anlegen.
 - **Schwer erreichbar:** Bei Bewusstlosigkeit oder Erschöpfung ist eine Bergung mit Hilfe der Crew nötig. Notfalls Hilfe rufen.
 
@@ -135,7 +135,7 @@ Position in Grad und Dezimalminuten, zum Beispiel 54° 19,35' N und 009° 22,50'
 Digitaler Selektivruf verwendet eine neunstellige **MMSI-Nummer**, die jedem Schiffsfunkgerät zugeordnet ist. Die Nummer wird bei der Registrierung vergeben. Mit DSC lässt sich ein Notruf per Tastendruck absetzen, die Position wird automatisch übertragen, sofern das Gerät mit einem GPS verbunden ist.
 
 ## Notrufnummern
-Die Seenotrettung ist über UKW Kanal 16 und, je nach Land, über eigene Notrufnummern erreichbar. In Deutschland ist die DGzRS zuständig, in den Niederlanden die Kustwacht und in Dänemark die Seenotrettung. Die aktuellen Nummern und Kanäle vor dem Törn aus amtlichen Quellen prüfen und an Bord notieren.
+Die Seenotrettung ist über UKW Kanal 16 und, je nach Land, über eigene Notrufnummern erreichbar. In Deutschland ist die DGzRS zuständig, in den Niederlanden die Kustwacht. Die aktuellen Nummern und Kanäle vor dem Törn aus amtlichen Quellen prüfen und an Bord notieren.
 
 > Merksatz: Kanal 16 hören, Notruf kurz, vollständig und klar. Die Position ist das Wichtigste, danach Art der Not und Personenzahl.
 `,
@@ -300,7 +300,7 @@ Der Anker ist die wichtigste Option. Ankern vorbereiten, Kette lösen und Anker 
   {
     id: "n36", module: "m6", title: "Verkehrstrennungsgebiete (TSS)", minutes: 5,
     body: `
-In stark befahrenen Seegebieten gibt es **Verkehrstrennungsgebiete** (TSS, Traffic Separation Scheme). Der Verkehr ist dort in zwei Richtungen getrennt, damit sich Schiffe nicht begegnen. Auf eurer Strecke betrifft das vor allem die Zufahrten zu großen Häfen wie IJmuiden und die Elbe sowie Bereiche der Deutschen Bucht. Die genaue Lage steht in der aktuellen Seekarte.
+In stark befahrenen Seegebieten gibt es **Verkehrstrennungsgebiete** (TSS, Traffic Separation Scheme). Der Verkehr ist dort in zwei Richtungen getrennt, damit sich Schiffe nicht begegnen. Auf eurer Strecke liegt ein solches Gebiet zwischen Vlie und Borkum. Zu beachten sind außerdem die Zufahrt nach IJmuiden und die Elbmündung. Die genaue Lage steht in der aktuellen Seekarte.
 
 ## Aufbau
 - **Trennlinie:** Eine Linie in der Mitte trennt die beiden Fahrtrichtungen. Sie ist in der Karte markiert, auf dem Wasser nicht sichtbar.

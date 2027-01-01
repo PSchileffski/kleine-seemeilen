@@ -103,7 +103,7 @@ Papiere sind die unsichtbare Ausrüstung. Ohne die richtigen Dokumente kann eine
 ## Führerschein
 - **Sportbootführerschein See (SBF See):** In deutschen Gewässern brauchen Motorboote mit mehr als 15 kW (ca. 20 PS) einen SBF See für die Führung. Bei Segelbooten mit Hilfsmotor gilt die gleiche Leistungsgrenze.
 - **Gültigkeit:** Klärt, wer als Schiffsführer auf der Strecke verantwortlich ist, und ob der Schein für alle Abschnitte gilt, auch im Ausland.
-- **Ausland:** Die Niederlande und Dänemark haben eigene Regeln. Für die Strecke prüfen, welche Nachweise nötig sind.
+- **Ausland:** In den Niederlanden gelten eigene Regeln für Sportboote, in Deutschland die deutschen Vorgaben. Für die Strecke prüfen, welche Nachweise nötig sind.
 
 ## Schiffspapiere
 - **Schiffsbrief oder Eigentumsnachweis:** Belegt das Eigentum, muss an Bord sein.
@@ -118,7 +118,7 @@ Papiere sind die unsichtbare Ausrüstung. Ohne die richtigen Dokumente kann eine
 - **Notfall-Hotline:** Die Nummer des Versicherers in der Mappe notieren.
 
 ## Funk
-- **UKW-Seefunkzeugnis:** Für den Betrieb von Sprechfunkgeräten auf Schiffen braucht man in Deutschland ein Funkzeugnis. Der Schiffsführer oder eine Person an Bord muss es haben. Die genauen Anforderungen für Sportboote vorab klären.
+- **UKW-Sprechfunkzeugnis:** Für den Betrieb eines UKW-Funkgeräts an Bord ist ein Funkzeugnis nötig. Im Sportbootführerschein See ist es in der Regel enthalten. Das vorher mit der Sportbootschule bestätigen.
 - **DSC und MMSI:** Ein DSC-Gerät braucht eine eigene MMSI-Nummer, die bei der Registrierung vergeben wird. Sie steht im Funkvertrag oder im Schiffsfunkzeugnis.
 - **Funkstation:** Die Nummer der Station und der Schiffsname an Bord vermerkt.
 
