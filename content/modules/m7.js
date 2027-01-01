@@ -96,7 +96,7 @@ Die Ankunft ist oft der unterschätzte Teil einer Etappe. Viele Schäden entsteh
   },
 
   {
-    id: "n28", module: "m7", title: "Papiere, Versicherung und Funkzeugnis", minutes: 5,
+    id: "n28", module: "m7", title: "Papiere, Versicherung und Funkzeugnisse", minutes: 5,
     body: `
 Papiere sind die unsichtbare Ausrüstung. Ohne die richtigen Dokumente kann eine Fahrt untersagt werden, und im Schadensfall zahlt die Versicherung nicht. Diese Übersicht hilft, die wichtigsten Punkte zu klären, bevor der Törn beginnt. Verbindliche Auskünfte geben die zuständigen Behörden und Versicherer.
 
@@ -118,7 +118,8 @@ Papiere sind die unsichtbare Ausrüstung. Ohne die richtigen Dokumente kann eine
 - **Notfall-Hotline:** Die Nummer des Versicherers in der Mappe notieren.
 
 ## Funk
-- **UKW-Sprechfunkzeugnis:** Für den Betrieb eines UKW-Funkgeräts an Bord ist ein Funkzeugnis nötig. Im Sportbootführerschein See ist es in der Regel enthalten. Das vorher mit der Sportbootschule bestätigen.
+- **Zwei Funkzeugnisse, getrennt zu erwerben:** Es gibt nicht das eine Sprechfunkzeugnis, sondern zwei. Das **SRC** (Short Range Certificate) gilt für den Seefunk. Das **UBI** gilt für den Binnenfunk. Beide sind nicht Teil des Sportbootführerscheins, sondern werden separat erworben.
+- **Für euren Törn:** Auf der Nordsee und der Ostsee ist das SRC das relevante Zeugnis. Vorher klären, ob und wo das UBI zusätzlich nötig ist, etwa für Binnengewässer.
 - **DSC und MMSI:** Ein DSC-Gerät braucht eine eigene MMSI-Nummer, die bei der Registrierung vergeben wird. Sie steht im Funkvertrag oder im Schiffsfunkzeugnis.
 - **Funkstation:** Die Nummer der Station und der Schiffsname an Bord vermerkt.
 
