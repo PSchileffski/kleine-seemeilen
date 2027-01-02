@@ -7,7 +7,7 @@ Ein Nugget-Lernformat für den Segeltörn **Port Zeelande (Grevelingen) → Gro�
 - GitHub Pages: https://pschileffski.github.io/kleine-seemeilen/
 - Gitserver (nur im Heimnetz): http://git.schileffski.de:8083/
 
-36 Nuggets à ca. 5 Minuten in 7 Modulen, jede mit einem Kurz-Check. Dazu 10 Checklisten für typische Situationen an Bord. Gesamt ca. 3 Stunden Lesestoff.
+38 Nuggets à ca. 5 Minuten in 7 Modulen, jedes mit einem Kurz-Check, viele mit Skizze. Dazu 13 Checklisten für typische Situationen an Bord. Gesamt ca. 3 Stunden Lesestoff.
 
 ## Öffnen
 
@@ -33,7 +33,7 @@ scripts/                 Build, Veröffentlichung und Inhaltsprüfung
 
 Die Nuggets stehen je Modul in `content/modules/mX.js`. Jede Datei hängt ihre Nuggets an `window.NUGGETS` an. Die Reihenfolge der Dateien steht in `index.html` und in `scripts/check-content.js`.
 
-Ein Nugget hat diese Felder: `id`, `module`, `title`, `minutes`, `body`, `quiz`. Die IDs bleiben stabil, weil der Lernfortschritt im Browser daran hängt. Neue Nuggets bekommen eine neue ID.
+Ein Nugget hat diese Felder: `id`, `module`, `title`, `minutes`, `body`, `quiz` und optional `links` (Quellen mit `t` = Titel, `u` = Adresse). Die IDs bleiben stabil, weil der Lernfortschritt im Browser daran hängt. Neue Nuggets bekommen eine neue ID.
 
 Im `body` gelten nur diese Auszeichnungen:
 
@@ -42,9 +42,10 @@ Im `body` gelten nur diese Auszeichnungen:
 - `1. Schritt` (nummerierte Liste)
 - `> Merksatz:` (gelbe Box)
 - `**fett**`
+- `[Skizze]` oder `[Skizze 2]` in eigener Zeile: setzt die Skizze aus `content/figures.js` an dieser Stelle ein
 - Leerzeile = neuer Absatz
 
-Im Quiz ist `answer` der Index der richtigen Antwort (0-basiert). Keine Backticks im Text verwenden, außer als Template-String-Begrenzung.
+Im Quiz ist `answer` der Index der richtigen Antwort (0-basiert). Die Reihenfolge wird bei der Anzeige gemischt. Keine Backticks im Text verwenden, außer als Template-String-Begrenzung.
 
 Vor dem Commit prüfen: `node scripts/check-content.js`
 

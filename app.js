@@ -2,7 +2,7 @@
   "use strict";
 
   const KEY = "tidenhub.done.v1";
-  const CHECK_KEY = "kleine-seemeilen.checks.v1";
+  const CHECK_KEY = "kleine-seemeilen.checks.v2";
   const app = document.getElementById("app");
   const done = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
   let checks = JSON.parse(localStorage.getItem(CHECK_KEY) || "{}");
@@ -17,8 +17,12 @@
 
   const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 
+  const figHtml = (f) => '<figure class="fig">' + f.svg + "<figcaption>" + esc(f.caption) + "</figcaption></figure>";
+
   // Mini-Markdown: ## Überschrift, - Liste, 1. nummerierte Liste, > Merksatz, Absätze
-  function md(src) {
+  // [Skizze] setzt die erste Skizze des Nuggets ein, [Skizze 2] die zweite. Der Rest folgt am Ende.
+  function md(src, figs) {
+    const open = new Set(figs.keys());
     const out = [];
     let list = null;
     let listTag = null;
@@ -42,6 +46,13 @@
     for (const raw of src.trim().split("\n")) {
       const line = raw.trim();
       if (!line) { flushPara(); flushList(); continue; }
+      const sk = line.match(/^\[Skizze(?: (\d+))?\]$/);
+      if (sk) {
+        const k = Number(sk[1] || 1) - 1;
+        flushPara(); flushList();
+        if (figs[k]) { out.push(figHtml(figs[k])); open.delete(k); }
+        continue;
+      }
       if (line.startsWith("## ")) {
         flushPara(); flushList();
         out.push("<h3>" + inline(line.slice(3)) + "</h3>");
@@ -58,8 +69,19 @@
       }
     }
     flushPara(); flushList();
+    open.forEach((k) => out.push(figHtml(figs[k])));
     return out.join("\n");
   }
+
+  // Antworten mischen, damit die Position nichts verrät
+  const shuffled = (list) => {
+    const a = [...list];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
 
   const byId = (id) => NUGGETS.find((n) => n.id === id);
   const idxOf = (id) => NUGGETS.findIndex((n) => n.id === id);
@@ -109,15 +131,15 @@
       '<p class="crumb"><a href="#">← Übersicht</a> · ' + esc(m.title) + " · Nugget " + (i + 1) + "/" + NUGGETS.length + "</p>" +
       "<h1>" + esc(n.title) + "</h1>" +
       '<div class="timer"><span id="clock">' + n.minutes + ':00</span> <button id="start">▶ 5-Min-Timer</button></div>' +
-      '<div class="body">' + md(n.body) + "</div>" +
-      (window.FIGURES && window.FIGURES[n.id]
-        ? '<figure class="fig">' + window.FIGURES[n.id].svg +
-          "<figcaption>" + esc(window.FIGURES[n.id].caption) + "</figcaption></figure>"
-        : "") +
+      '<div class="body">' + md(n.body, (window.FIGURES || {})[n.id] || []) +
+      (n.links
+        ? '<h3>Quellen und aktuelle Infos</h3><ul>' + n.links.map((l) =>
+          '<li><a href="' + esc(l.u) + '" target="_blank" rel="noopener">' + esc(l.t) + "</a></li>").join("") + "</ul>"
+        : "") + "</div>" +
       '<section class="quiz"><h3>Kurz-Check</h3>' +
       "<p>" + esc(n.quiz.q) + "</p>" +
       '<form id="quiz">' +
-      n.quiz.options.map((o, k) => '<label><input type="radio" name="q" value="' + k + '"> ' + esc(o) + "</label>").join("") +
+      shuffled(n.quiz.options.map((o, k) => [o, k])).map(([o, k]) => '<label><input type="radio" name="q" value="' + k + '"> ' + esc(o) + "</label>").join("") +
       '<button type="submit">Prüfen</button></form>' +
       '<p id="feedback" aria-live="polite"></p></section>' +
       '<p class="actions"><button id="mark" class="' + (isDone ? "on" : "") + '">' +
@@ -203,7 +225,7 @@
         left -= 1;
         if (left <= 0) {
           clearInterval(timer);
-          clock.textContent = "Zeit! Markiere die Nugget, wenn du fertig bist.";
+          clock.textContent = "Zeit! Markiere das Nugget, wenn du fertig bist.";
         } else {
           clock.textContent = fmt(left);
         }

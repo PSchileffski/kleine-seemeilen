@@ -7,35 +7,37 @@ window.NUGGETS.push(
 Der Kurs zum Wind bestimmt, wie das Boot liegt, wie schnell es läuft und wie die Segel stehen. Wer das Prinzip verstanden hat, kann jede Situation einordnen.
 
 ## Der scheinbare Wind
-Auf einem fahrenden Boot spürst du den **scheinbaren Wind**. Er ist die Summe aus echtem Wind (den du an Land oder am Wetterbericht hörst) und deinem Fahrtwind. Fährt das Boot gegen den Wind, addiert sich der Fahrtwind dazu und der Wind kommt stärker und weiter von vorn. Fährt es vom Wind weg, wird der scheinbare Wind schwächer und kommt von weiter hinten.
+Auf einem fahrenden Boot spürst du den **scheinbaren Wind**. Er setzt sich aus dem wahren Wind (dem aus dem Wetterbericht) und deinem Fahrtwind zusammen. Der scheinbare Wind kommt immer **weiter von vorn** als der wahre. Am Wind ist er stärker, vor dem Wind schwächer.
 
-Praktisch heißt das: Am Wind scheint der Wind stärker, als er tatsächlich ist. Das ist der Grund, warum Segler bei Starkwind an Deck oft mehr Wind spüren als die Vorhersage vermuten lässt.
+Das ist auch eine Falle: Vor dem Wind fühlen sich 20 Knoten bei 6 Knoten Fahrt nur wie 14 an. Erst beim Anluven merkst du, wie viel Wind wirklich weht. Deshalb vor dem Wind nach dem wahren Wind reffen.
+
+[Skizze]
 
 ## Die Kurse zum Wind
 - **Am Wind** (ca. 40 bis 45 Grad zum Wind): Das Boot liegt am engsten zum Wind. Die Segel sind dicht geholt, das Boot krängt am stärksten. Gegen den Wind kommt man voran, aber nur im Zickzack.
-- **Halber Wind** (Wind seitlich, etwa 90 Grad): Die Segel sind mittel offen. Auf diesem Kurs läuft die Bavaria meist am schnellsten.
+- **Halber Wind** (Wind seitlich, etwa 90 Grad): Die Segel sind mittel offen. Ein schneller und angenehmer Kurs.
 - **Raumschots** (Wind von seitlich hinten, etwa 120 bis 150 Grad): Die Segel sind weit offen. Angenehm zu segeln, aber auf Halsen achten.
 - **Vor dem Wind** (Wind genau von hinten): Die Segel stehen seitlich, das Boot läuft mit dem Wind. Hier droht die ungewollte Halse, wenn der Kurs schwankt.
 
 ## Die Rumpfgeschwindigkeit
-Ein Verdränger-Segelboot kann nicht beliebig schnell fahren. Die Grenze nennt man **Rumpfgeschwindigkeit**. Als Faustformel gilt: Rumpfgeschwindigkeit in Knoten ca. 1,34 mal die Wurzel aus der Wasserlinienlänge in Fuß. Für ein Boot mit rund 9 m Wasserlinie sind das etwa 7 Knoten. Darüber hinaus steigt der Widerstand stark an, das Boot bleibt aber nicht schneller.
+Ein Verdränger-Segelboot kann nicht beliebig schnell fahren. Die Grenze nennt man **Rumpfgeschwindigkeit**. Als Faustformel gilt: Rumpfgeschwindigkeit in Knoten ca. 1,34 mal die Wurzel aus der Wasserlinienlänge in Fuß. Bei 8 m Wasserlinie sind das knapp 7 Knoten. Mehr Segel oder mehr Gas bringt dann kaum noch Fahrt, nur mehr Last.
 
 ## Warum das für euch zählt
-Die Strecke führt überwiegend nach Osten bis Nordosten. Bei **Westwind** segelt ihr meist halber Wind bis raumschots, das ist angenehm und schnell. Bei **Ostwind** müsst ihr oft am Wind kreuzen oder motoren. Die Wetterlage entscheidet also über Tagesetappen und über den Motoreinsatz.
+An der holländischen Küste geht es nach Norden, ab Vlieland überwiegend nach Osten. **Westwind** bedeutet also erst halben Wind, dann raumen bis achterlichen Wind. Das ist schnell, macht die Küste aber zur Leeküste. Bei **Ostwind**, im Frühjahr häufig, müsst ihr ab Vlieland kreuzen oder motoren. Die Wetterlage entscheidet also über Tagesetappen und über den Motoreinsatz.
 
-## Die Windrose
-Plane jede Etappe mit einer Windrose: Wo kommt der Wind her, wo fährst du hin, welcher Kurs ergibt sich daraus? Die Differenz zwischen Kursziel und Windrichtung bestimmt, wie das Boot liegt. Diese Überlegung ist die Basis für Segelpläne.
+## Kurs und Wind vergleichen
+Stell dir vor jeder Etappe drei Fragen: Wo kommt der Wind her, wo fährst du hin, welcher Kurs ergibt sich daraus? Die Differenz zwischen Kursziel und Windrichtung bestimmt, wie das Boot liegt. Diese Überlegung ist die Basis für Segelpläne.
 
 ## Trimm und Signale
 Flattert das Vorliek des Vorsegels, ist die Schot zu offen. Dichter holen, bis es ruhig steht. Zieht das Segel gleichmäßig, ist es richtig getrimmt. Ausführlich dazu im Nugget zum Segeltrimm.
 
-> Merksatz: Die Richtung zum Wind bestimmt Geschwindigkeit, Krängung und Bequemlichkeit. Halber Wind ist meist der schnellste Kurs.
+> Merksatz: Die Richtung zum Wind bestimmt Geschwindigkeit, Krängung und Bequemlichkeit. Der scheinbare Wind kommt immer weiter von vorn als der wahre.
 `,
     quiz: {
-      q: "Ihr fahrt bei Westwind über die Nordsee nach Osten. Welcher Kurs ist das wahrscheinlich?",
-      options: ["Hart am Wind", "Halber Wind bis raumschots", "Direkt gegen den Wind"],
+      q: "Ihr fahrt bei Westwind vor den Watteninseln nach Osten. Welcher Kurs ist das?",
+      options: ["Hart am Wind", "Raumschots bis vor dem Wind", "Halber Wind"],
       answer: 1,
-      why: "Der Wind kommt von hinten-seitlich. Das ist ein angenehmer Kurs zum Wind, bei dem das Boot schnell läuft."
+      why: "Der Wind kommt von hinten. Das ist schnell, aber die ungewollte Halse droht, und der Wind fühlt sich schwächer an, als er ist."
     }
   },
 
@@ -44,30 +46,32 @@ Flattert das Vorliek des Vorsegels, ist die Schot zu offen. Dichter holen, bis e
     body: `
 Jeder Kurswechsel ist eine Entscheidung darüber, wie die Segel über das Boot wandern. Bei der Wende wechselt der Bug durch den Wind, bei der Halse das Heck. Beides ist Standardwissen, aber die Halse ist deutlich gefährlicher.
 
+[Skizze]
+
 ## Wenden: Der Bug geht durch den Wind
-Beim Wenden dreht das Boot so, dass der Wind von einer Seite auf die andere wechselt. Das Vorsegel bläht sich kurz gegen den Wind und schlägt dann auf die neue Seite über. Die Großsegelschot bleibt meist ein Stück weit dicht.
+Beim Wenden dreht das Boot so, dass der Wind von einer Seite auf die andere wechselt. Das Vorsegel wechselt die Seite, das dicht geholte Großsegel geht fast von selbst mit.
 - **Ansage:** "Klar zur Wende!" Die Crew bestätigt.
 - **Ablauf:** Ruder langsam geben, Fahrt halten. Vorschot lösen. Wenn das Vorsegel über den Bug geht, neue Schot dichtholen.
-- **Typischer Fehler:** Zu wenig Fahrt. Das Boot bleibt im Wind stehen und treibt rückwärts. Dieser Zustand heißt "in den Eisen".
-- **Gegenmaßnahme:** Ruder kurz auf die alte Seite legen, um die Fahrt wieder aufzunehmen. Dann die Wende erneut versuchen.
+- **Typischer Fehler:** Zu wenig Fahrt. Das Boot bleibt im Wind stehen und treibt rückwärts. Man sagt: Das Boot "hängt im Wind".
+- **Gegenmaßnahme:** Vorsegel back halten, also auf der alten Seite stehen lassen. Der Wind drückt den Bug dann herum. Treibt das Boot rückwärts, wirkt das Ruder umgekehrt.
 
 ## Halsen: Das Heck geht durch den Wind
 Beim Halsen läuft der Wind über das Heck. Das Großsegel wechselt die Seite und der **Großbaum** schwingt mit großer Kraft über. Das ist das gefährlichste Manöver an einem Segelboot.
 - **Ansage:** "Klar zur Halse!" Alle wissen, dass der Baum gleich wandert.
-- **Ablauf:** Großschot kontrolliert mitnehmen, bevor der Baum sich bewegt. Kopf einziehen. Der Baum wandert über die Mitte, die Crew stoppt ihn mit der Schot.
-- **Preventer:** Ein zusätzliches Tau, das den Baum am Bug festhält und ein Überschwingen verhindert. Vor allem bei Wind von hinten sinnvoll.
-- **Nie die Großschot fliegen lassen.** Ein Baum, der ungebremst schwingt, kann Menschen über Bord werfen oder verletzen.
+- **Ablauf:** Großschot dichtholen, bis der Baum fast mittig steht. Dann langsam durch den Wind drehen. Sobald das Segel die Seite wechselt, die Schot zügig, aber kontrolliert fieren.
+- **Niemand steht im Schwenkbereich** von Baum und Großschot. Ein ungebremster Baum kann tödlich verletzen.
+- **Bullenstander (Preventer):** Leine von der Baumnock nach vorn. Sie hält den Baum fest und verhindert die ungewollte Halse. Vor einer gewollten Halse muss sie gelöst werden.
 
 ## Warum die Halse oft ungewollt passiert
-Bei raumschots und vor dem Wind kann sich das Boot in Wellen drehen. Der Kurs wechselt, das Großsegel schlägt unkontrolliert über. Deshalb: Bei Wind von hinten den Großbaum mit einer Schot festsetzen oder einen Preventer setzen.
+Bei raumschots und vor dem Wind kann sich das Boot in Wellen drehen. Der Kurs wechselt, das Großsegel schlägt unkontrolliert über. Deshalb lieber 20 bis 30 Grad höher steuern als genau vor dem Wind und einen Bullenstander setzen.
 
-## Route-Bezug
-Halsen entstehen bei Kursänderungen in Kanälen, an Tonnen und bei Richtungswechseln um Helgoland. Plane sie bei Starkwind möglichst vermeiden und fahre bei unsicherem Wind lieber eine Wende oder motore.
+## Auf eurer Strecke
+Bei Westwind wird die Halse ab Vlieland zum Thema. Zu zweit und bei viel Wind ist die **Kuhwende** die sichere Alternative: anluven, wenden und auf der neuen Seite wieder abfallen. Der Bogen ist größer, aber der Baum kommt nicht mit Gewalt herüber.
 
 ## Übung
 Beides im ruhigen Revier üben, bei leichtem Wind und mit der ganzen Crew. Die Abläufe werden routiniert und jede Person weiß, wo sie steht.
 
-> Merksatz: Bei der Halse kommt der Baum schneller, als du denkst. Schot kontrollieren, Kopf einziehen, Preventer bei Wind von hinten.
+> Merksatz: Bei der Halse kommt der Baum schneller, als du denkst. Schot kontrollieren, Schwenkbereich frei, im Zweifel Kuhwende.
 `,
     quiz: {
       q: "Was passiert bei einer Halse?",
@@ -84,14 +88,14 @@ Beides im ruhigen Revier üben, bei leichtem Wind und mit der ganzen Crew. Die A
   {
     id: "n07", module: "m2", title: "Reffen: rechtzeitig, nicht zu spät", minutes: 5,
     body: `
-Reffen bedeutet, die Segelfläche zu verkleinern. Das senkt Krängung, Belastung und Risiko. Ein gut gereffter Segel fährt oft schneller als ein überladenes, weil das Boot aufrechter liegt und besser greift.
+Reffen bedeutet, die Segelfläche zu verkleinern. Das senkt Krängung, Belastung und Risiko. Ein gerefftes Boot ist oft genauso schnell, weil es aufrechter segelt und weniger Abdrift hat.
 
 ## Warum reffen?
-Die Faustregel lautet: **Lieber einmal zu früh reffen als Material, Crew oder Boot riskieren.** Ein zu großes Segel erzeugt Krängung, die das Boot aus dem Gleichgewicht bringt. Das Ruder verliert Wirkung, das Boot läuft in Lee, und in Böen kann es kentern.
+Die Faustregel lautet: **Lieber einmal zu früh reffen als Material, Crew oder Boot riskieren.** Zu viel Segel krängt das Boot. Es wird **luvgierig**: Es will in den Wind drehen, und du brauchst immer mehr Ruder dagegen. In einer Böe hebt sich das Ruder aus dem Wasser, und das Boot schießt unkontrolliert in den Wind. Spätestens bei dauerndem Ruderdruck ist ein Reff fällig.
 
 ## Reffsysteme
-- **Bindereff:** Das Großsegel wird am Baum mit Reffleinen festgebunden. Die Methode ist älter und erfordert, dass die Crew das Segel am Baum sichert.
-- **Rollreff:** Das Großsegel wird um den Baum oder einen Rollmechanismus gewickelt. Schneller und sicherer, weil die Crew nicht am Baum arbeiten muss.
+- **Bindereff:** Das Großsegel wird ein Stück gefiert und mit Reffleinen neu am Baum befestigt. Robust, aber oft muss jemand an den Mast.
+- **Rollgroß:** Das Segel rollt in den Mast oder Baum. Bequem vom Cockpit aus. Wird unter Druck gerollt, kann es klemmen.
 - **Rollfock:** Das Vorsegel wird eingerollt. Bei Starkwind bleibt so eine handliche Fläche.
 - **Sturmfock:** Ein kleines Vorsegel aus stabilem Tuch, das man bei starkem Wind anschlägt. Wird nur bei schwerem Wetter genutzt.
 
@@ -99,16 +103,17 @@ Die Faustregel lautet: **Lieber einmal zu früh reffen als Material, Crew oder B
 - Ab etwa Windstärke 5 (17 bis 21 Knoten) prüfen, ob ein Reff sinnvoll ist.
 - Ab Windstärke 6 (22 bis 27 Knoten) meist reffen, besonders bei Wellen.
 - Böen, die das Boot stark krängen lassen: sofort reffen. Die Krängung zeigt die Belastung besser als die Windmessung.
-- Dunkelheit, Seegang und Strom gegen Wind sind Gründe, früher zu reffen.
+- Zu zweit, bei Dunkelheit, Seegang oder Strom gegen Wind früher reffen. Vor der Abfahrt geht es am leichtesten.
 
 ## Ablauf (vereinfacht)
-1. Boot in einen ruhigen Kurs bringen, Großschot lösen, Segel entlasten. Am Wind weg, halber Wind ist ideal.
-2. Großsegel am Fall lösen, Reffleine oder Rollreff bedienen.
-3. Vorliek wieder straff holen und Schot neu trimmen. Das Segel muss ruhig stehen, ohne Falten.
-4. Kontrolle: Stehen Reffleinen richtig, sind die Lazy Jacks sauber, hängt der Baum gerade?
+1. Auf einen hohen Am-Wind-Kurs gehen, wenn nötig mit Motor. Großschot und Baumniederholer fieren, bis das Groß ohne Druck steht.
+2. Großfall bis zur Markierung fieren und das Reffauge am Vorliek befestigen.
+3. Großfall wieder kräftig durchsetzen.
+4. Reffleine am Achterliek dichtholen, dann Großschot wieder dicht. Tuch am Baum nur locker zusammenbinden.
+5. Vorsegel passend verkleinern.
 
 ## Motorsegeln
-Bei Gegenwind und Seegang ist Motorsegeln (Motor plus Teilsegel) oft die sichere Lösung. Achtung: Dann gilt das Boot rechtlich als Motorfahrzeug (siehe Nugget zu den Ausweichregeln). Wenn der Motor im Strom gegen Wind stark gefordert wird, kann das Boot trotzdem nur langsam vorankommen.
+Bei Gegenwind und Seegang ist Motorsegeln (Motor plus Teilsegel) oft die sichere Lösung. Achtung: Dann gilt das Boot als Maschinenfahrzeug und muss am Tag vorn einen schwarzen Kegel mit der Spitze nach unten zeigen. Wenn der Motor im Strom gegen Wind stark gefordert wird, kann das Boot trotzdem nur langsam vorankommen.
 
 ## Vor dem Törn
 Die Reffs vorab an Land einmal durchspielen. Im Ernstfall sollte jede Person wissen, wo die Reffleine liegt und wie sie zu bedienen ist.
@@ -129,18 +134,20 @@ Die Reffs vorab an Land einmal durchspielen. Im Ernstfall sollte jede Person wis
 Im Hafen ist der Motor das wichtigste Werkzeug. Wer die Kräfte kennt, die auf das Boot wirken, kann Manöver planen statt zu hoffen. Die Hafen-Manöver sind schwieriger als das Segeln auf offener See, weil wenig Platz ist und jede Bewegung sichtbar wird.
 
 ## Die Kräfte, die wirken
-- **Radeffekt (Propellerwalk):** Bei Rückwärtsfahrt zieht das Heck bei den meisten Booten mit Rechtsdrehschraube nach **Backbord**. Bei Vorwärtsfahrt ist der Effekt kleiner. Beobachte, wie sich euer Boot verhält, und plane danach.
+- **Radeffekt:** Der Propeller schiebt das Heck auch seitlich, vor allem rückwärts aus dem Stand. Bei rechtsdrehender Schraube zieht das Heck rückwärts nach **Backbord**. Bei Booten mit Saildrive ist der Effekt schwächer. Im freien Wasser ausprobieren.
 - **Ruderwirkung:** Das Ruder wirkt nur, wenn das Wasser am Ruderblatt vorbeiströmt, also bei Fahrt. Im Stand oder bei sehr langsamer Fahrt bringt das Ruder kaum etwas.
 - **Wind:** Die Aufbauten wirken wie ein Segel. Starker Seitenwind dominiert das Manöver, das Boot dreht oder treibt ab.
 - **Strom:** In Häfen und Einfahrten kann der Strom stärker sein als der Wind. Das Boot treibt dann im Strom ab, obwohl der Motor läuft.
 
 ## Das Spring-Prinzip
-Der wichtigste Trick beim Manövrieren ist der **Vorspring**: Eine Leine vom Bug nach achtern zum Steg, die das Boot als Drehpunkt festhält. Mit dem Ruder auf Seite, mit Motor vorwärts, dreht sich das Heck vom Steg weg. So lässt sich das Boot seitlich vom Steg lösen, ohne dass es nach vorn oder hinten rutscht.
+Der wichtigste Trick beim Manövrieren ist die **Vorspring**: Eine Leine vom Bug schräg nach hinten zum Steg. Gibst du langsam vorwärts Gas, kann das Boot nicht voraus, sondern dreht um den Bug. Mit dem Ruder **zum Steg** schwenkt das Heck vom Steg weg. Das nennt man **Eindampfen in die Vorspring**. Ein Fender am Bug schützt den Rumpf.
+
+[Skizze]
 
 ## Ablegen (Schritt für Schritt)
 1. Leinen klar machen, Fender umhängen, Motor warm laufen lassen.
 2. Mit Wind und Strom in Gedanken planen: Wohin wirkt die Kraft?
-3. Vorspring setzen oder Leinen lösen, dann vorsichtig rückwärts. Das Heck nach Abstand prüfen.
+3. In die Vorspring eindampfen, bis das Heck frei ist. Dann auskuppeln, Leine einholen und rückwärts wegfahren.
 4. Erst Kurs setzen, wenn genug Platz ist. Bei Unsicherheit anhalten und neu planen.
 
 ## Anlegen (Schritt für Schritt)
@@ -149,19 +156,19 @@ Der wichtigste Trick beim Manövrieren ist der **Vorspring**: Eine Leine vom Bug
 - Leinen und Fender früh bereitlegen, nicht erst im letzten Moment.
 - Der erste Kontakt sollte mit dem Fender erfolgen, nicht mit dem Rumpf.
 
-## Route-Bezug
-In niederländischen und deutschen Häfen kann der Strom an der Einfahrt stärker sein als der Wind. Dort plant man das Anlegen gegen den Strom, und zwar mit einem Puffer in der Fahrt.
+## Auf eurer Strecke
+In niederländischen und deutschen Häfen kann der Strom an der Einfahrt stärker sein als der Wind. Kommen Wind und Strom aus verschiedenen Richtungen, zählt meist der Strom. Sprecht zu zweit vorher ab: Wer steuert, wer bringt welche Leine zuerst aus? Die erste Leine ist oft eine Spring oder Mittelleine, weil sie das Boot allein halten kann.
 
 ## Übung
 Im Hafen mit einem Fender als Ziel üben. Zehn Minuten am Steg mit dem Spring-Prinzip bringen mehr Sicherheit als jede Theorie.
 
-> Merksatz: Gegen Wind und Strom anlegen, Fahrt so niedrig halten, dass du jederzeit stoppen kannst. Der Vorspring ist dein Drehpunkt.
+> Merksatz: Gegen Wind und Strom anlegen, Fahrt so niedrig halten, dass du jederzeit stoppen kannst. Die Vorspring ist dein Drehpunkt.
 `,
     quiz: {
-      q: "Du willst rückwärts aus der Box. Wohin zieht das Heck bei einem Boot mit Rechtsdrehschraube typischerweise?",
+      q: "Du willst rückwärts aus der Box. Wohin zieht das Heck bei einer rechtsdrehenden Schraube typischerweise?",
       options: ["Nach Steuerbord", "Nach Backbord", "Gar nicht"],
       answer: 1,
-      why: "Bei Rückwärtsfahrt wirkt die Schraube so, dass das Heck meist nach Backbord schiebt. Das ist bei jedem Boot anders, also beobachten."
+      why: "Bei Rückwärtsfahrt wirkt die Schraube so, dass sie das Heck meist nach Backbord zieht. Das ist bei jedem Boot anders, also beobachten."
     }
   },
 
@@ -171,29 +178,31 @@ Im Hafen mit einem Fender als Ziel üben. Zehn Minuten am Steg mit dem Spring-Pr
 Trimm ist die Kunst, das Segel so einzustellen, dass es Kraft erzeugt, ohne das Boot zu überladen. Gut getrimmte Segel laufen schneller, liegen ruhiger und sind leichter zu steuern. Trimm ist praktisches Verständnis für Strömung am Segel.
 
 ## Wie ein Segel wirkt
-Ein Segel ist ein gebogener Flügel. Der Wind strömt auf der Luvseite schneller vorbei als auf der Leeseite, dadurch entsteht ein Unterdruck, der das Boot nach vorn zieht. Die Strömung muss an beiden Kanten sauber anliegen. Flattert eine Kante, ist der Trimm falsch.
+Ein Segel ist ein gebogener Flügel. Der Wind strömt auf der **Leeseite** schneller vorbei als auf der Luvseite. Dort entsteht Unterdruck, der das Segel nach Lee und nach vorn zieht. Kiel und Ruder verhindern, dass das Boot seitlich wegrutscht, übrig bleibt Vortrieb. Die Strömung muss an beiden Kanten sauber anliegen. Flattert eine Kante, ist der Trimm falsch.
 
 ## Großsegel
 - **Vorliek:** Die vordere Kante am Mast. Sie muss straff sein, sonst flattert das Segel am Mast und die Kraft geht verloren.
 - **Achterliek:** Die hintere Kante. Sie wird über die Großschot und den Traveller eingestellt.
-- **Traveller:** Schiene im Cockpit, mit der der Baum seitlich verschoben wird. Mit dem Traveller regelt man die Stärke des Segels im Wind.
+- **Traveller:** Schiene im Cockpit, mit der der Baum seitlich verschoben wird. So änderst du den Winkel des Segels, ohne seine Form zu verändern.
 - **Baumniederholer:** Eine Leine, die den Baum nach unten zieht. Sie hält das Achterliek richtig und verhindert, dass der Baum hochsteigt.
 
 ## Vorsegel (Fock oder Genua)
-- **Holepunkt:** Die Stelle am Deck, an der die Schot die Segelkante herumführt. Je weiter nach vorn der Holepunkt, desto dichter fährt das Segel.
-- **Schotwinkel:** Der Winkel zwischen Schot und Segelkante. Er bestimmt, wie offen das Segel steht.
-- **Fockschot:** Mit der Schot dichtholen, bis das Vorliek sauber anliegt.
+- **Holepunkt:** Die Stelle an Deck, an der die Schot umgelenkt wird. Weiter vorn zieht sie mehr nach unten und schließt das Achterliek. Weiter hinten wird das Segel unten flacher und öffnet oben. Das hilft bei viel Wind.
+- **Teilweise gerollte Genua:** Den Holepunkt nach vorn setzen.
+- **Windfäden:** Kleine Wollfäden am Vorliek zeigen die Strömung auf beiden Seiten.
+
+[Skizze]
 
 ## Trimm-Signale
-- **Flattern am Vorliek:** Die Schot ist zu offen. Dichter holen.
-- **Flattern am Achterliek:** Das Segel ist zu straff getrimmt. Schot etwas fieren.
-- **Flattern an der Fock-Kante:** Der Holepunkt zu weit hinten oder die Schot zu offen.
-- **Das Boot krängt stark:** Das Segel ist zu dicht. Schot fieren oder Reff setzen.
+- **Vorliek fällt ein oder Luv-Faden steigt:** Schot dichter holen oder etwas abfallen.
+- **Lee-Faden wirbelt:** Schot etwas fieren oder anluven. Das Segel ist zu dicht, ohne dass es flattert. Dieser Fehler fällt ohne Windfäden kaum auf.
+- **Achterliek flattert:** Achterliekleine leicht dichtholen, bis es gerade aufhört.
+- **Starke Krängung und Ruderdruck:** Großschot oder Traveller fieren. Bleibt es so, reffen.
 
 ## Trimm in Böen
-In Böen das Segel kurz fieren, das Boot richtet sich auf. Danach wieder dichtholen. Diese Bewegung nennt man "Böen laufen lassen". Bei starkem Wind wird das Boot durch Fieren besser kontrollierbar.
+In Böen das Segel kurz fieren, das Boot richtet sich auf. Danach wieder dichtholen. Musst du das ständig tun, ist zu viel Segel oben.
 
-> Merksatz: Ein ruhig stehendes Segel ist ein gut getrimmtes Segel. Flattert es, bist du zu offen. Krängt das Boot zu stark, bist du zu dicht.
+> Merksatz: Fieren, bis das Vorliek gerade einfällt, dann ein Stück dichtholen. Im Zweifel lieber etwas zu offen als zu dicht.
 `,
     quiz: {
       q: "Das Vorliek des Vorsegels flattert. Was ist die richtige Reaktion?",
@@ -209,14 +218,14 @@ In Böen das Segel kurz fieren, das Boot richtet sich auf. Danach wieder dichtho
 Der Motor ist beim Segeln oft die wichtigste Sicherheitsreserve: beim Ablegen, Anlegen, in Flaute, in Engstellen und bei Gegenwind. Ein Ausfall im Strom oder vor der Hafeneinfahrt kann gefährlich werden. Deshalb sollte jede Person an Bord die Grundlagen kennen.
 
 ## Kühlwasser
-Die meisten Bootsmotoren kühlen mit **Seewasser**. Eine Pumpe saugt Wasser durch einen Seeventil-Durchlass an, leitet es um den Motor und stößt es meist über den Auspuff wieder aus.
-- Der **Kühlwasser-Austritt** (ein dünner Strahl oder Tropfen am Auspuff) zeigt, dass die Pumpe arbeitet. Diesen Strahl beim Start und während der Fahrt kontrollieren.
-- Ist kein Wasser am Auspuff, sofort abstellen. Der Motor überhitzt schnell und kann Schaden nehmen.
-- Die **Impeller** (Flügelrad in der Kühlwasserpumpe) verschleißt. Er sollte regelmäßig gewechselt werden, meist alle ein bis zwei Jahre, je nach Betriebsstunden.
-- Ein verstopfter Seeventilfilter reduziert den Durchfluss. Vor dem Törn säubern.
+Die meisten Bootsmotoren haben zwei Kreisläufe: innen Kühlflüssigkeit wie im Auto, außen **Seewasser**, das sie kühlt. Eine Pumpe saugt es durch das Seeventil an und stößt es mit dem Abgas wieder aus.
+- Der **Kühlwasser-Austritt** (stoßweise Wasser aus dem Auspuff) zeigt, dass die Pumpe arbeitet. Diesen Strahl beim Start und während der Fahrt kontrollieren.
+- Kommt kein Wasser, Motor abstellen, sobald das Boot sicher ist. Der häufigste Grund ist ein geschlossenes Seeventil, danach ein verstopfter Filter oder defekter Impeller.
+- Der **Impeller** (Gummiflügelrad in der Seewasserpumpe) verschleißt. Er sollte regelmäßig gewechselt werden, meist alle ein bis zwei Jahre, je nach Betriebsstunden.
+- Ein verstopfter Seewasserfilter bremst den Durchfluss. Vor dem Törn säubern.
 
 ## Kraftstoff
-- **Dieselfilter** halten Schmutz und Wasser zurück. Wasser im Diesel ist ein häufiger Grund für Motorstörungen.
+- **Dieselfilter** halten Schmutz und Wasser zurück. Wasser und Dieselpest (Bakterienschlamm) sind häufige Gründe für Ausfälle, gerade wenn Seegang den Tank nach dem Winter aufwirbelt. Ersatzfilter gehören an Bord.
 - **Wasserabscheider:** Zeigt Wasser im Kraftstoff. Regelmäßig entleeren.
 - **Entlüften:** Nach einem leeren Tank oder einem Filterwechsel muss Luft aus dem System. Die Entlüftungsschrauben und das Handpumpen folgen der Anleitung des Herstellers.
 - Den Dieselvorrat vor dem Törn prüfen und ausreichend Reserve einplanen.
@@ -228,7 +237,7 @@ Die meisten Bootsmotoren kühlen mit **Seewasser**. Eine Pumpe saugt Wasser durc
 - **Ruckeln oder Aussetzer:** Oft Kraftstoff oder Luft im System.
 
 ## Motorausfall in der Praxis
-Wenn der Motor in einer Engstelle oder vor dem Hafen ausfällt, sind die Optionen: Segel setzen, Anker fallen lassen, Hilfe rufen. Für Notfälle ist der Anker im Bug vorbereitet. Den Funk bereithalten, bevor es eng wird.
+Fällt der Motor in einer Engstelle aus: Vorsegel ausrollen und Fahrt ins Schiff bringen, sonst ankern, dann Hilfe rufen. In Einfahrten ist der Anker deshalb klar zum Fallen und das Vorsegel bereit. Den Funk bereithalten, bevor es eng wird.
 
 ## Propeller und Leinen
 Leinen, Netze oder Angelschnur können sich um den Propeller wickeln. Das führt zu Ausfall oder Schaden an der Dichtung. Vor dem Start einen kurzen Blick ins Wasser werfen, wenn Leinen im Wasser hängen.

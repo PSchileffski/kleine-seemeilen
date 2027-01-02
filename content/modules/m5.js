@@ -7,20 +7,20 @@ window.NUGGETS.push(
 Wind ist die wichtigste Größe für Segler. Die Beaufort-Skala ordnet Windstärken in zwölf Stufen ein und beschreibt, was man an Bord erlebt. Dazu kommen Böen, Richtung und Vorhersagen. Wer die Begriffe kennt, versteht jede Wetterangabe.
 
 ## Beaufort-Skala (Richtwerte)
-- **Bft 3** (7 bis 10 kn): Leichte Brise. Der Wind bewegt Blätter und dünne Zweige. Angenehm zum Segeln. Auf offener See entstehen kleine Wellen mit Schaumkämmen.
-- **Bft 4** (11 bis 16 kn): Mäßige Brise. Der Wind hebt Staub und Papier. Gute Segelbedingungen, Wellen von etwa einem halben Meter.
-- **Bft 5** (17 bis 21 kn): Frische Brise. Kleine Bäume schwanken. Reff-Check, Wellen um einen Meter.
-- **Bft 6** (22 bis 27 kn): Starker Wind. Dicke Äste bewegen sich, Wind pfeift in Leinen. Reffen, Wellen um zwei bis drei Meter.
-- **Bft 7** (28 bis 33 kn): Steifer Wind. Ganze Bäume bewegen sich. Hartes Segeln, Hafen ernsthaft erwägen. Wellen bis rund vier Meter.
-- **Bft 8** (34 bis 40 kn): Stürmischer Wind. Zweige brechen ab. Sturm-Vorbereitung, Segeln wird gefährlich.
+- **Bft 3** (7 bis 10 kn): Schwache Brise. Erste vereinzelte Schaumköpfe, Wellen um einen halben Meter. Angenehm zum Segeln.
+- **Bft 4** (11 bis 16 kn): Mäßige Brise. Schaumköpfe werden häufig, Wellen um einen Meter. Gute Segelbedingungen.
+- **Bft 5** (17 bis 21 kn): Frische Brise. Überall Schaumköpfe, Wellen um zwei Meter. Erstes Reff.
+- **Bft 6** (22 bis 27 kn): Starker Wind. Große Wellen, Kämme brechen, Gischt. Wellen um drei Meter. Für ein Boot dieser Größe zu zweit gegenan kaum sinnvoll.
+- **Bft 7** (28 bis 33 kn): Steifer Wind. Die See türmt sich, Schaumstreifen. Wellen um vier Meter. Im Hafen bleiben.
+- **Bft 8** (34 bis 40 kn): Stürmischer Wind. Wellen über fünf Meter. Gefährlich.
 
-Die Wellenhöhen sind grobe Richtwerte für offene See. In flachem Wasser und in Engstellen können die Wellen anders aussehen.
+Die Wellenhöhen gelten für offene See nach längerer Windwirkung. Im flachen Wasser und in den Seegatten sind sie oft niedriger, aber viel steiler und gefährlicher.
 
 ## Böen und Mittelwind
 Die Vorhersage nennt meist einen Mittelwert und dazu Böen. Böen sind kurze Spitzen über dem Mittel, oft 30 bis 50 Prozent höher. Ein Mittelwind von 18 Knoten mit Böen bis 28 Knoten ist für das Boot ein Bft-6-Erlebnis. Entscheidend für das Reffen sind die Böen, nicht der Mittelwert.
 
 ## Richtung und Drehung
-Die Windrichtung wird als Herkunftsrichtung angegeben. Nord-Wind kommt von Norden. Ändert sich die Richtung während des Tages, bedeutet das oft einen Wetterwechsel. Dreht der Wind gegen die Uhrzeit (Linksdrehung), spricht man von Rückdrehung. Dreht er im Uhrzeigersinn, von Rechtsdrehung. Die Richtung der Drehung hilft beim Einordnen von Fronten.
+Die Windrichtung wird als Herkunftsrichtung angegeben. Nord-Wind kommt von Norden. Ändert sich die Richtung während des Tages, bedeutet das oft einen Wetterwechsel. Dreht er im Uhrzeigersinn, zum Beispiel von Südwest auf West, heißt das im Seewetterbericht **rechtdrehend**. Dreht er gegen den Uhrzeigersinn, heißt es **rückdrehend**. Die Richtung der Drehung hilft beim Einordnen von Fronten.
 
 ## Vorhersagebegriffe
 - **Zeitweise:** Die Bedingung tritt immer wieder auf, aber nicht ständig.
@@ -30,10 +30,10 @@ Die Windrichtung wird als Herkunftsrichtung angegeben. Nord-Wind kommt von Norde
 - **Gewitter:** Kann plötzlichen Wind mit Böen und Regen bringen. Bei Gewitter sofort Vorbereitungen treffen.
 
 ## Wetterquellen
-- **Deutscher Wetterdienst (DWD):** Seewetterbericht und Seewetterkarten für die Deutsche Bucht und die Ostsee. Regelmäßig veröffentlicht, auch über Funk.
+- **Deutscher Wetterdienst (DWD):** Seewetterbericht und Seewetterkarten für die Deutsche Bucht und die Ostsee. Für euch wichtig sind die Gebiete Deutsche Bucht, Südwestliche Nordsee und Westliche Ostsee.
 - **Niederländischer Wetterdienst (KNMI):** Für die Strecke in den Niederlanden und die Nordsee vor der Küste.
-- **NAVTEX:** Telexnachrichten für Küstenbereiche auf See, die über ein spezielles Empfangsgerät kommen. Enthalten Warnungen und Wetterberichte.
-- **UKW-Wetterfunk:** Wetterberichte und Sturmwarnungen werden regelmäßig auf UKW-Kanälen ausgestrahlt.
+- **UKW:** Küstenwachen und Verkehrszentralen senden Wetter und Warnungen zu festen Zeiten. Auf See oft die einzige Quelle, wenn das Handynetz fehlt. Zeiten und Kanäle vorher notieren.
+- **NAVTEX:** Warnungen und Wetter als Text, wenn ein Empfänger an Bord ist.
 - **Wetter-Apps:** Sie zeigen Modelle und Prognosen. Eine Ergänzung, keine alleinige Quelle.
 
 ## Routine vor dem Ablegen
@@ -63,8 +63,8 @@ Die Stärke des Windes hängt vom Druckunterschied ab: Je dichter die Isobaren (
 ## Fronten
 Fronten sind Grenzen zwischen unterschiedlichen Luftmassen. Sie bewegen sich mit dem Wetter.
 
-- **Warmfront:** Warme Luft schiebt sich über die kalte. Zuerst kommen hohe Wolkenschichten, dann dichtere Wolken und langsam einsetzender Regen. Der Wind dreht im Durchzug meist nach rechts, und der Druck fällt zunächst.
-- **Kaltfront:** Kalte Luft schiebt sich unter die warme und hebt sie an. Es gibt meist einen kräftigen Regenschauer mit Böen. Danach wird es schnell kühler und die Sicht ist oft besser. Der Wind dreht ebenfalls, aber oft heftiger und mit kurzen Böenspitzen.
+- **Warmfront:** Warme Luft schiebt sich über kalte. Erst hohe Schleierwolken, dann Schichtwolken und Dauerregen. Vorher fällt der Druck, und der Wind dreht oft auf Süd bis Südost zurück. Beim Durchzug dreht er recht auf Südwest.
+- **Kaltfront:** Kalte Luft schiebt sich unter die warme und hebt sie an. Es gibt meist einen kräftigen Regenschauer mit Böen. Danach wird es schnell kühler und die Sicht ist oft besser. Der Wind springt recht, oft von Südwest auf Nordwest, mit starken Böen. An der holländischen Küste und vor den Inseln wird er dann auflandig.
 - **Okklusion:** Kalt- und Warmfront vereinigen sich. Das Wetter ist oft unruhig und kann lange andauern.
 
 Diese Abläufe sind eine Vereinfachung. Reale Fronten verhalten sich oft anders, besonders über Küsten und Inseln.
@@ -75,7 +75,7 @@ Ein **schnell fallender Luftdruck** ist ein frühes Warnsignal. Als Faustregel g
 Das Barometer zeigt die Tendenz: Steigt der Druck, wird das Wetter in der Regel besser. Fällt er, wird es in der Regel schlechter. Die absolute Höhe ist weniger wichtig als die Änderung.
 
 ## Gewitter
-Gewitter entstehen bei starker Erwärmung und feuchter Luft. Auf See können sie plötzlich auftreten. Anzeichen sind Türme aus Cumulonimbus-Wolken mit flachem Amboss. Vor dem Gewitter kann der Wind stark drehen oder plötzlich einbrechen, dann folgen Böen. Blitzschutz und Sicherung der Crew sind dann wichtig.
+Gewitter entstehen bei starker Erwärmung und feuchter Luft. Auf See können sie plötzlich auftreten. Anzeichen sind Türme aus Cumulonimbus-Wolken mit flachem Amboss. Vor dem Gewitter kann der Wind stark drehen oder plötzlich einbrechen, dann folgen Böen. Dann früh Segel bergen, Abstand zu Land halten und während des Gewitters Mast, Wanten und Reling nicht berühren.
 
 ## Praxis
 - Beobachte den Himmel. Sich aufbauende Wolken zeigen Veränderung.
@@ -107,29 +107,37 @@ Welle wächst mit drei Größen:
 Eine kurze Strecke ergibt kurze, steile Wellen. Eine lange Strecke ergibt hohe, langgezogene Wellen. Im Wattenmeer ist der Fetch oft begrenzt, daher sind die Wellen dort kürzer und steiler als auf der offenen Nordsee.
 
 ## Dünung und Seegang
-- **Seegang** ist die Welle, die der Wind direkt erzeugt.
+- **Windsee** ist die Welle, die der Wind vor Ort erzeugt.
 - **Dünung** ist die Welle, die aus einem entfernten Sturm kommt und ohne Wind weiterläuft. Sie kann auch bei ruhigem Wetter hoch sein.
 - **Kreuzsee** entsteht, wenn zwei Wellensysteme aus verschiedenen Richtungen aufeinandertreffen. Das Boot wird unregelmäßig geschüttelt.
 
 ## Gefahren im Flachwasser
-- **Brechende Wellen** über Sandbänken und an Wattkanten. Sie können das Boot quer treffen und überschlagen.
-- **Grundseegang:** Wenn die Welle den Boden spürt, bricht sie früher und höher. Das passiert schon in wenigen Metern Tiefe.
-- **Abnehmende Tiefe:** Die Tiefe nimmt schnell ab. Der Kiel kann aufsetzen, wenn man zu dicht an eine Sandbank fährt.
-- **Wechselnde Priele:** Im Watt wechseln die Wasserrinnen mit jeder Gezeit und jedem Sturm. Die Tonnen sind wichtiger als jede Erinnerung.
+- **Grundseen:** Wird es flach, bremst der Boden die Welle. Sie wird kürzer, steiler und bricht. Über Sandbänken kann so eine Welle ein Boot umwerfen.
+- **Aufsetzen im Wellental:** Bei zwei Meter Welle fehlt im Tal rund ein Meter Wasser.
+- **Wandernde Sände:** Rinnen verlagern sich über Wochen und nach Stürmen. Eine Karte vom Vorjahr kann falsch sein.
+
+## Legerwall: die Gefahr an dieser Küste
+Weht der Wind auf die Küste zu, liegt sie in Lee. Das heißt **Legerwall**. Fällt dann der Motor aus oder reißt ein Segel, treibt das Boot auf den Strand. Bei Westwind ist die ganze holländische Küste Legerwall, bei Nordwest auch die Küste der Watteninseln.
+
+[Skizze]
+
+- Mehr Abstand halten, je stärker der Wind auflandig weht. Mehrere Seemeilen sind dann angemessen.
+- **Seegatten sind bei auflandigem Starkwind tabu**, auch wenn dahinter der Hafen liegt. Auf See abzuwarten ist sicherer als eine brechende Einfahrt.
+- Vorher festlegen, welcher Hafen bei Westwind anlaufbar bleibt. Seehäfen mit tiefer Einfahrt wie IJmuiden sind besser als Seegatten.
 
 ## Strom gegen Welle
-Ist der Strom gegen den Wind, wird die Welle deutlich steiler. Das passiert besonders an Engstellen, Einfahrten und Seegatten. Die Crew spürt es als harte Schläge. Vermeide diese Stellen bei Starkwind oder warte auf Stromkenterung.
+Ist der Strom gegen den Wind, wird die Welle deutlich steiler. Das passiert besonders an Engstellen, Einfahrten und Seegatten. Die Crew spürt es als harte Schläge. Vermeide diese Stellen bei Starkwind oder warte, bis Strom und Wind in dieselbe Richtung laufen.
 
 ## Wattenmeer praktisch
 - Immer im markierten Fahrwasser bleiben, dem Tonnenstrich folgen.
-- Bei Niedrigwasser fallen Flächen trocken. Ein Boot sitzt dann auf Schlick oder Sand und kann nicht ohne Hilfe loskommen.
+- Bei Niedrigwasser fallen Flächen trocken. Ein Kielboot liegt dann schräg und muss auf die nächste Flut warten.
 - Auf den Wasserstand achten: Ein Dezimeter weniger kann eine Passage unmöglich machen.
 - Bei Grundberührung ruhig bleiben, den Motor vorsichtig einsetzen und Gewicht verlagern (siehe Nugget Notfälle).
 
 ## Welle im Hafen
 Auch im Hafen kann Welle durch Schiffe oder Wind entstehen. Schwell kommt schräg in die Einfahrt, das Boot wird gegen den Steg gedrückt. Fender und Leinen müssen darauf vorbereitet sein.
 
-> Merksatz: Auf Flachwasser macht die Welle die Stelle gefährlicher, als die Karte zeigt. Abstand zur Untiefe halten und den Strom mit einplanen.
+> Merksatz: Bei auflandigem Wind ist das tiefe Wasser dein Freund, nicht die nahe Küste. Kein Seegatt bei auflandigem Starkwind.
 `,
     quiz: {
       q: "Warum ist dieselbe Welle auf Flachwasser gefährlicher?",
@@ -146,10 +154,20 @@ Auch im Hafen kann Welle durch Schiffe oder Wind entstehen. Schwell kommt schrä
   {
     id: "n20", module: "m5", title: "Frühjahr auf der Nordsee: Kälte und Kleidung", minutes: 5,
     body: `
-Im Frühjahr ist die Nordsee kalt, nass und windig. Die Wassertemperatur liegt meist zwischen 5 und 9 °C. Viele Segler unterschätzen das. Kälte ist nicht nur unangenehm, sie ist eine echte Gefahr, weil sie die Konzentration, die Bewegungsfähigkeit und das Urteilsvermögen beeinträchtigt.
+Im Frühjahr ist die Nordsee kalt, nass und windig. Die Wassertemperatur liegt meist zwischen 5 und 9 °C. Kälte ist mehr als unangenehm: Sie macht langsam, ungeschickt und unaufmerksam. Und wer ins Wasser fällt, hat wenig Zeit.
 
 ## Die Realität im März und April
 Die Luft ist oft nur wenige Grad warm, dazu kommen Wind, Regen und Gischt. Das Empfinden von Kälte wird stark durch den Wind bestimmt. Die Kühlwirkung durch Wind wird als Windchill bezeichnet. Bei 5 °C und 20 Knoten Wind fühlt sich die Luft deutlich kälter an.
+
+## Was im kalten Wasser passiert
+Als Faustregel gilt **1 - 10 - 1**:
+- **1 Minute Kälteschock:** Du schnappst unkontrolliert nach Luft. Ohne Weste ertrinkt man oft in dieser Phase. Festhalten, Kopf oben, nur atmen.
+- **10 Minuten Bewegung:** Danach gehorchen Hände und Arme nicht mehr. Eine Leiter hochzuklettern wird unmöglich.
+- **1 Stunde bis zur Bewusstlosigkeit:** Je nach Kleidung, Körperbau und Temperatur auch früher.
+
+[Skizze]
+
+Deshalb ist die Weste im März keine Frage des Wetters. Sie rettet genau in der ersten Minute.
 
 ## Wärmeverlust
 Der Körper verliert Wärme auf vier Wegen:
@@ -168,11 +186,12 @@ Nasse Kleidung kühlt stark aus. Schwitzen unter wasserdichter Kleidung macht si
 Die Stufen gehen fließend ineinander. Wer Zittern bemerkt, sollte Maßnahmen ergreifen, bevor es schlechter wird.
 
 ## Erste Hilfe bei Unterkühlung
-- Die Person aus der Kälte und Nässe holen, trocken legen.
-- Vorsichtig wärmen, zum Beispiel mit Decken und warmen, nicht heißen Getränken.
+- Möglichst waagerecht bergen und liegen lassen. Nicht herumlaufen lassen.
+- Aus Wind und Nässe holen, vorsichtig trocken anziehen.
+- Langsam wärmen, zuerst den Rumpf. Warme, süße Getränke nur, wenn die Person klar ist und schlucken kann.
 - Keine Alkohol- und Kaffee-Gaben. Alkohol erweitert die Gefäße und verstärkt den Wärmeverlust.
 - Nicht massieren, nicht direkt an heiße Heizungen legen.
-- Bei Bewusstseinsstörung oder schwacher Atmung: Notruf absetzen.
+- Nach jedem Sturz ins kalte Wasser ärztlichen Rat per Funk holen. Bei Verwirrung oder schwacher Atmung sofort MAYDAY.
 
 ## Kleidung: das Zwiebelprinzip
 1. **Innen:** Merino oder Funktionsunterwäsche. Keine Baumwolle, weil sie Wasser aufnimmt und kaum trocknet.
@@ -185,9 +204,9 @@ Dazu: Mütze, Handschuhe, Gesichtsschutz bei starkem Wind, wasserdichte und ruts
 Ein Overall (Ölzeug mit Latz) schützt vor Nässe und Wind. Ein Trockenanzug ist die sicherste Lösung für kalte Gewässer, ist aber teuer und muss gut passen. Für den Törn genügt meist ein dichtes Ölzeug mit wärmender Innenschicht.
 
 ## An Deck
-Bei Deck-Arbeit grundsätzlich eine Rettungsweste tragen, zusätzlich bei Schlechtwetter eine Lifeline einpinnen. Die Person im Cockpit soll sich festhalten und nicht über die Reling beugen.
+Zu zweit und bei diesen Wassertemperaturen ist eine einfache Regel sinnvoll: Weste immer, eingepickt bei Dunkelheit, allein im Cockpit, auf dem Vorschiff und ab dem ersten Reff.
 
-> Merksatz: Kälte allein ist nicht das Hauptproblem. Nass und unbeweglich wird es gefährlich. Früh schichten, früh wärmen, früh melden.
+> Merksatz: 1 Minute atmen, 10 Minuten bewegen, 1 Stunde bei Bewusstsein. Die Weste trägst du für die erste Minute.
 `,
     quiz: {
       q: "Welches Material ist für Bordkleidung im Frühjahr am ungünstigsten?",
@@ -209,12 +228,14 @@ Isobaren sind Linien gleichen Luftdrucks, meist in Hektopascal (hPa) angegeben. 
 Je enger die Isobaren beieinander liegen, desto stärker der Wind. Der Druckgradient ist die Änderung des Drucks pro Strecke. Ein enges Isobarenbild bedeutet also Starkwind, ein weites Bild Schwachwind. Diese Beziehung gilt besonders auf offener See.
 
 ## Windrichtung
-Auf der Nordhalbkugel weht der Wind nicht direkt von Hoch zu Tief, sondern weitgehend parallel zu den Isobaren. Dabei hat das Tief die Luft links und das Hoch rechts, wenn man in Windrichtung schaut. Das ist eine gute Merkhilfe: Stehst du mit dem Rücken zum Wind, liegt das Tief links vor dir.
+Auf der Nordhalbkugel weht der Wind nicht direkt von Hoch zu Tief, sondern weitgehend parallel zu den Isobaren. Die Merkhilfe: Stehst du mit dem **Rücken zum Wind**, liegt das Tief links, meist etwas vor dir.
+
+[Skizze]
 
 Die Reibung am Boden und an der Küste lenkt den Wind leicht ab, in Richtung Tief. Über dem Meer ist das weniger stark.
 
 ## Fronten auf der Karte
-Fronten sind mit Symbolen gekennzeichnet. Die Legende der Karte zeigt die Form. Warmfronten und Kaltfronten unterscheiden sich in Symbol und Farbe. Die Front bewegt sich in Richtung der Luftmasse, die sie schiebt. Wer die Bewegungsrichtung kennt, sieht, welches Gebiet in den nächsten Stunden betroffen ist.
+Fronten sind mit Symbolen gekennzeichnet. Warmfronten tragen Halbkreise, oft rot. Kaltfronten tragen Dreiecke, oft blau. Die Symbole zeigen in Zugrichtung. Wer die Bewegungsrichtung kennt, sieht, welches Gebiet in den nächsten Stunden betroffen ist.
 
 ## Wolken und Niederschlag
 Die Karte zeigt Bewölkung und Niederschlag mit Symbolen. Eine dichte Bewölkung im Bereich einer Front bedeutet Regen oder Schauer. Wolkenlose Gebiete liegen oft im Hochdruckbereich.
