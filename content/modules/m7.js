@@ -20,7 +20,7 @@ Der Nord-Ostsee-Kanal verbindet die Elbmündung bei Brunsbüttel mit der Kieler 
 
 ## Ablauf für Segler (grob)
 1. **Vor der Einfahrt:** Den Revierfunk und die aktuellen Hinweise lesen. Wartezeiten vor den Schleusen können variieren.
-2. **Funkkontakt:** Die Verkehrszentrale oder die Schleusenbehörde über den angegebenen Kanal anrufen. Name, Position, Ziel und Bootsdaten nennen.
+2. **Funkkontakt:** Die Schleusenbehörde über den Kanal anrufen, der für den Schleusenbereich gilt. Laut DSV-Merkblatt ist das **Kanal 13** (Ruf „Kiel-Kanal I“) für Brunsbüttel und **Kanal 12** (Ruf „Kiel-Kanal IV“) für Holtenau. Für die Streckenkanäle gelten **Kanal 2** und **Kanal 3**. Name, Position, Ziel und Bootsdaten nennen. Die Kanäle vor der Fahrt im aktuellen Merkblatt prüfen.
 3. **Warten:** Im vorgegebenen Bereich liegen, bis die Schleusung angekündigt wird. Anweisungen der Schleuse befolgen.
 4. **Einfahren:** In der Schleuse festmachen, Fender und lange Leinen bereit. Die Leinen werden von der Schleusenwand aus gefasst oder von der Crew an Bord gehalten.
 5. **Schleusung:** Wasser wird gehoben oder gesenkt. Die Leinen müssen mitgehen. Die Crew hält Abstand zu den Wänden und den Schiffsbewegungen.
@@ -119,7 +119,7 @@ Papiere sind die unsichtbare Ausrüstung. Ohne die richtigen Dokumente kann eine
 
 ## Funk
 - **Zwei Funkzeugnisse, getrennt zu erwerben:** Es gibt nicht das eine Sprechfunkzeugnis, sondern zwei. Das **SRC** (Short Range Certificate) gilt für den Seefunk. Das **UBI** gilt für den Binnenfunk. Beide sind nicht Teil des Sportbootführerscheins, sondern werden separat erworben.
-- **Für euren Törn:** Auf der Nordsee und der Ostsee ist das SRC das relevante Zeugnis. Vorher klären, ob und wo das UBI zusätzlich nötig ist, etwa für Binnengewässer.
+- **Für euren Törn:** Beide Zeugnisse sind an Bord vorhanden, das SRC für Nordsee und Ostsee, das UBI für Binnengewässer und den Kanal.
 - **DSC und MMSI:** Ein DSC-Gerät braucht eine eigene MMSI-Nummer, die bei der Registrierung vergeben wird. Sie steht im Funkvertrag oder im Schiffsfunkzeugnis.
 - **Funkstation:** Die Nummer der Station und der Schiffsname an Bord vermerkt.
 
